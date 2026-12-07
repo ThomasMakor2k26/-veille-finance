@@ -1,8 +1,558 @@
 {
- "genere_le": "2026-12-07T01:06:23.459535+00:00",
+ "genere_le": "2026-12-07T09:44:56.164565+00:00",
  "fenetre_heures": 24,
- "nb_articles": 108,
+ "nb_articles": 156,
  "articles": [
+  {
+   "titre": "Nvidia rassure, Anthropic bat des records, la Bourse chute : ce qu’il faut comprendre",
+   "source": "Investing.com",
+   "theme": "Bourse / Marchés",
+   "couleur": "FFD966",
+   "url": "https://fr.investing.com/analysis/nvidia-rassure-anthropic-bat-des-records-la-bourse-chute--ce-quil-faut-comprendre-200458584",
+   "url_propre": "https://fr.investing.com/analysis/nvidia-rassure-anthropic-bat-des-records-la-bourse-chute--ce-quil-faut-comprendre-200458584",
+   "date_publication": "",
+   "vu_le": "2026-12-07T09:45:00.347606+00:00",
+   "resume": ""
+  },
+  {
+   "titre": "Le choc tarifaire de Trump n’est qu’une première offre, et le compte à rebours a déjà commencé",
+   "source": "Investing.com",
+   "theme": "Finance / Economie (général)",
+   "couleur": "D9D9D9",
+   "url": "https://fr.investing.com/analysis/le-choc-tarifaire-de-trump-nest-quune-premiere-offre-et-le-compte-a-rebours-a-deja-commence-200458586",
+   "url_propre": "https://fr.investing.com/analysis/le-choc-tarifaire-de-trump-nest-quune-premiere-offre-et-le-compte-a-rebours-a-deja-commence-200458586",
+   "date_publication": "",
+   "vu_le": "2026-12-07T09:45:00.342544+00:00",
+   "resume": ""
+  },
+  {
+   "titre": "Un bear market rally ?",
+   "source": "Investing.com",
+   "theme": "Finance / Economie (général)",
+   "couleur": "D9D9D9",
+   "url": "https://fr.investing.com/analysis/un-bear-market-rally--200458566",
+   "url_propre": "https://fr.investing.com/analysis/un-bear-market-rally--200458566",
+   "date_publication": "",
+   "vu_le": "2026-12-07T09:45:00.331349+00:00",
+   "resume": ""
+  },
+  {
+   "titre": "Quand Paris emprunte plus cher qu’Athènes : la France, nouvelle périphérie de l’euro",
+   "source": "Investing.com",
+   "theme": "Finance / Economie (général)",
+   "couleur": "D9D9D9",
+   "url": "https://fr.investing.com/analysis/quand-paris-emprunte-plus-cher-quathenes--la-france-nouvelle-peripherie-de-leuro-200458625",
+   "url_propre": "https://fr.investing.com/analysis/quand-paris-emprunte-plus-cher-quathenes--la-france-nouvelle-peripherie-de-leuro-200458625",
+   "date_publication": "",
+   "vu_le": "2026-12-07T09:45:00.326638+00:00",
+   "resume": ""
+  },
+  {
+   "titre": "AMD, Nvidia, Micron : mais qui fait les cours ?",
+   "source": "Investing.com",
+   "theme": "Finance / Economie (général)",
+   "couleur": "D9D9D9",
+   "url": "https://fr.investing.com/analysis/amd-nvidia-micron--mais-qui-fait-les-cours--200458596",
+   "url_propre": "https://fr.investing.com/analysis/amd-nvidia-micron--mais-qui-fait-les-cours--200458596",
+   "date_publication": "",
+   "vu_le": "2026-12-07T09:45:00.310909+00:00",
+   "resume": ""
+  },
+  {
+   "titre": "Le rallye de +47% d’Anthropic dope la tech : 9 actions délaissées à surveiller",
+   "source": "Investing.com",
+   "theme": "Bourse / Marchés",
+   "couleur": "FFD966",
+   "url": "https://fr.investing.com/analysis/le-rallye-de-47-danthropic-dope-la-tech--9-actions-delaissees-a-surveiller-200458631",
+   "url_propre": "https://fr.investing.com/analysis/le-rallye-de-47-danthropic-dope-la-tech--9-actions-delaissees-a-surveiller-200458631",
+   "date_publication": "",
+   "vu_le": "2026-12-07T09:45:00.297789+00:00",
+   "resume": ""
+  },
+  {
+   "titre": "Si le boom de l’IA se transforme en effondrement, que se passera-t-il ensuite ?",
+   "source": "Investing.com",
+   "theme": "Finance / Economie (général)",
+   "couleur": "D9D9D9",
+   "url": "https://fr.investing.com/analysis/si-le-boom-de-lia-se-transforme-en-effondrement-que-se-passeratil-ensuite--200458633",
+   "url_propre": "https://fr.investing.com/analysis/si-le-boom-de-lia-se-transforme-en-effondrement-que-se-passeratil-ensuite--200458633",
+   "date_publication": "",
+   "vu_le": "2026-12-07T09:45:00.285698+00:00",
+   "resume": ""
+  },
+  {
+   "titre": "Les investissements dans les technologies stimulent les secteurs de l’industrie et de la construction aux États-Unis",
+   "source": "Investing.com",
+   "theme": "International",
+   "couleur": "F4B183",
+   "url": "https://fr.investing.com/analysis/les-investissements-dans-les-technologies-stimulent-les-secteurs-de-lindustrie-et-de-la-construction-aux-etatsunis-200458649",
+   "url_propre": "https://fr.investing.com/analysis/les-investissements-dans-les-technologies-stimulent-les-secteurs-de-lindustrie-et-de-la-construction-aux-etatsunis-200458649",
+   "date_publication": "",
+   "vu_le": "2026-12-07T09:45:00.271467+00:00",
+   "resume": ""
+  },
+  {
+   "titre": "OPA : la France aux premières loges ?",
+   "source": "Investing.com",
+   "theme": "Finance / Economie (général)",
+   "couleur": "D9D9D9",
+   "url": "https://fr.investing.com/analysis/opa--la-france-aux-premieres-loges--200458675",
+   "url_propre": "https://fr.investing.com/analysis/opa--la-france-aux-premieres-loges--200458675",
+   "date_publication": "",
+   "vu_le": "2026-12-07T09:45:00.258255+00:00",
+   "resume": ""
+  },
+  {
+   "titre": "Les obligations de Getlink accèdent à la catégorie investissement chez Fitch - Zonebourse Suisse",
+   "source": "ZoneBourse",
+   "theme": "Bourse / Marchés",
+   "couleur": "FFD966",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOalFFZFNVckVsUmVpVDJEOTdLT21hWG5tYzRtTjBMNVhLelhNSzR6c2NRc2VDQWs1eEwxaHFFeklvdzhSNGtNRzRwLWlyRTRWR3BiX1BEbF84V1ZiNGxCdVFyNkpQSmlMNGhKWDN2R3o4aWo5QnRYU2RTMTBrQTZDckRXeTc5ZTk0aDJqYkJtSEFoZFhEU3AyU2dhRllPM2dWd2laVzVGMkdsX2xlLWw4ZlI2VTdRaW1Hb1p5VzZ1Rl94a0RxWXZZMFdLVHBBTGpaTnc?oc=5&hl=fr&gl=FR&ceid=FR:fr",
+   "url_propre": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOalFFZFNVckVsUmVpVDJEOTdLT21hWG5tYzRtTjBMNVhLelhNSzR6c2NRc2VDQWs1eEwxaHFFeklvdzhSNGtNRzRwLWlyRTRWR3BiX1BEbF84V1ZiNGxCdVFyNkpQSmlMNGhKWDN2R3o4aWo5QnRYU2RTMTBrQTZDckRXeTc5ZTk0aDJqYkJtSEFoZFhEU3AyU2dhRllPM2dWd2laVzVGMkdsX2xlLWw4ZlI2VTdRaW1Hb1p5VzZ1Rl94a0RxWXZZMFdLVHBBTGpaTnc?oc=5&hl=fr&gl=FR&ceid=FR%3Afr",
+   "date_publication": "2026-12-07T09:35:25+00:00",
+   "vu_le": "2026-12-07T09:45:01.384798+00:00",
+   "resume": ""
+  },
+  {
+   "titre": "« GTA VI » : « Comment le soleil à douze rayons de Taïwan a-t-il pu se retrouver sur le Centre auto d’Emilio ? »",
+   "source": "Le Monde Economie",
+   "theme": "Finance / Economie (général)",
+   "couleur": "D9D9D9",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/07/gta-vi-comment-le-soleil-a-douze-rayons-de-taiwan-a-t-il-pu-se-retrouver-sur-le-centre-auto-d-emilio_6819094_3234.html",
+   "url_propre": "https://www.lemonde.fr/economie/article/2026/12/07/gta-vi-comment-le-soleil-a-douze-rayons-de-taiwan-a-t-il-pu-se-retrouver-sur-le-centre-auto-d-emilio_6819094_3234.html",
+   "date_publication": "2026-12-07T09:30:09+00:00",
+   "vu_le": "2026-12-07T09:44:59.880838+00:00",
+   "resume": "Votre trafic a Ã©tÃ© identifiÃ© comme automatisÃ© (bot). Si vous Ãªtes partenaire autorisÃ©, abonnÃ© au Monde, ou si vous souhaitez obtenir une autorisation dâaccÃ¨s Ã ce contenu, merci de contacter : licensing[@]groupelemonde.fr en joignant une copie de cette page dâerreur, incluant votre adresse I"
+  },
+  {
+   "titre": "\"Le seul libéral de France qui propose d'augmenter les impôts\": pourquoi David Lisnard veut rétablir la taxe d'habitation - BFM",
+   "source": "BFM Business",
+   "theme": "Finance / Economie (général)",
+   "couleur": "D9D9D9",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOZjZ4ZzZzOFpiWXRKaUhYNTJjWkkxX2pQV1BHek5FVXQyaDlBR3AycVEzcEQ1NkJUNk0zZktnQTVUc2dSclpkeWQxSDE4UGxsYTVJWl9fTFBTYmN0c29uSG1vUnpfemFkMllZcGxTaXhmNFdiSEc1Si1xWTQzWU1vbjVSWWFiTEVOZEYtUDJUMnNiQzVjSF9ncDVXTmMteDBlaWJ1aXl0SE5VNjFPUkRoYlVFbk5QdDZ0UkR2NTA3Y1J1aThSdHV0RlBmdnRFWi0yN3hzSDRUanFPdlJrQWdieHd2S2Jhcnd5TWZTdll0OXZMNWV4TkhtRm1BbjhOd0xaN1haa0NyWlVKY0pRcmlN?oc=5&hl=fr&gl=FR&ceid=FR:fr",
+   "url_propre": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOZjZ4ZzZzOFpiWXRKaUhYNTJjWkkxX2pQV1BHek5FVXQyaDlBR3AycVEzcEQ1NkJUNk0zZktnQTVUc2dSclpkeWQxSDE4UGxsYTVJWl9fTFBTYmN0c29uSG1vUnpfemFkMllZcGxTaXhmNFdiSEc1Si1xWTQzWU1vbjVSWWFiTEVOZEYtUDJUMnNiQzVjSF9ncDVXTmMteDBlaWJ1aXl0SE5VNjFPUkRoYlVFbk5QdDZ0UkR2NTA3Y1J1aThSdHV0RlBmdnRFWi0yN3hzSDRUanFPdlJrQWdieHd2S2Jhcnd5TWZTdll0OXZMNWV4TkhtRm1BbjhOd0xaN1haa0NyWlVKY0pRcmlN?oc=5&hl=fr&gl=FR&ceid=FR%3Afr",
+   "date_publication": "2026-12-07T09:25:32+00:00",
+   "vu_le": "2026-12-07T09:45:00.955256+00:00",
+   "resume": ""
+  },
+  {
+   "titre": "Les marchés boursiers reculent, la prudence prévalant avant la publication des résultats de Nvidia et la réuni - Boursorama",
+   "source": "Boursorama",
+   "theme": "Entreprises",
+   "couleur": "9DC3E6",
+   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNM3o5NnkxNjEyZmpTaEE2cFZuZ2hsR0F5c1ZKaUkyUXVDU0tzc0ZYYlFGU0Z1NG5rRnJUXy1NR2lXZDVWVmctSHp2Mnd6ekRrYVlhc3FJX2RxOU9vNnhRdHJjczI3eVp3eENWZUFsRldhTmRmMUJ0MlVaWDFhX00tRENxYmsta0ZMZDhPbUhYNmh0M2J0Uk5nc2k2ellUaUlkWFNsaXhSRjlRTG42OGl0SVNMVUdOU0V3YUc3U0U4U2JTRFNXaWJZdEREa29YeFZZTzlUMDhBalNtTmxIT3M1M2JEWlVhOVAwMGs4QUdOeDdFVU1PY1drVDg2Yldfc3FzWU1aSnYtMzNYUEJ2R1JsSVl1N0JFMVl4bWEzcEQ1MFBRcUlkWEHSAasCQVVfeXFMUGdTeTRPcGt1OUVkZzFLRkt4YS1kXzBsbnNzSnk4cFgycDg5NGJkQjFadnMtcFN5cVJxbVUxQXh3X29INnVMcVk1VjFMdzNJTHhncnNMSVd4QnhkSnJ0OVVVN1IzTThmU0M1UFRxeV8yMzJIekhPdVFnX1o3bEV4N0NDdGhrVWI3Njl2TDR0VlJLSGJtdlZVZThKVTk3S0FJejNxVGl6cWxySEY1RHpLLTlUMDRESXU3dE9OOE5pSjNLQjcxeFJvT2xqU0d6MkE4NnNiNlROd2htaVZXMjBqQ1VvdFZJYlhjTXJfS0U4X0tHd1dZeENSMXZ2Yko3b3RBTW8xSHpHWWtGMkd6TFM4YjJWT2lRTFJmYjJxSlJvbUR6Y0taVGlUdDdXM00?oc=5&hl=fr&gl=FR&ceid=FR:fr",
+   "url_propre": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNM3o5NnkxNjEyZmpTaEE2cFZuZ2hsR0F5c1ZKaUkyUXVDU0tzc0ZYYlFGU0Z1NG5rRnJUXy1NR2lXZDVWVmctSHp2Mnd6ekRrYVlhc3FJX2RxOU9vNnhRdHJjczI3eVp3eENWZUFsRldhTmRmMUJ0MlVaWDFhX00tRENxYmsta0ZMZDhPbUhYNmh0M2J0Uk5nc2k2ellUaUlkWFNsaXhSRjlRTG42OGl0SVNMVUdOU0V3YUc3U0U4U2JTRFNXaWJZdEREa29YeFZZTzlUMDhBalNtTmxIT3M1M2JEWlVhOVAwMGs4QUdOeDdFVU1PY1drVDg2Yldfc3FzWU1aSnYtMzNYUEJ2R1JsSVl1N0JFMVl4bWEzcEQ1MFBRcUlkWEHSAasCQVVfeXFMUGdTeTRPcGt1OUVkZzFLRkt4YS1kXzBsbnNzSnk4cFgycDg5NGJkQjFadnMtcFN5cVJxbVUxQXh3X29INnVMcVk1VjFMdzNJTHhncnNMSVd4QnhkSnJ0OVVVN1IzTThmU0M1UFRxeV8yMzJIekhPdVFnX1o3bEV4N0NDdGhrVWI3Njl2TDR0VlJLSGJtdlZVZThKVTk3S0FJejNxVGl6cWxySEY1RHpLLTlUMDRESXU3dE9OOE5pSjNLQjcxeFJvT2xqU0d6MkE4NnNiNlROd2htaVZXMjBqQ1VvdFZJYlhjTXJfS0U4X0tHd1dZeENSMXZ2Yko3b3RBTW8xSHpHWWtGMkd6TFM4YjJWT2lRTFJmYjJxSlJvbUR6Y0taVGlUdDdXM00?oc=5&hl=fr&gl=FR&ceid=FR%3Afr",
+   "date_publication": "2026-12-07T09:23:52+00:00",
+   "vu_le": "2026-12-07T09:45:00.810021+00:00",
+   "resume": ""
+  },
+  {
+   "titre": "Les Bourses européennes sur la réserve, entre Nvidia et la Fed - Boursorama",
+   "source": "Boursorama",
+   "theme": "Bourse / Marchés",
+   "couleur": "FFD966",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUWxsM2s1QXRjOXJrdTJHTzl3aVRXMkU3SFR0eVVfSThPSjVxdFJJbVp0OXB4eTd0VUZOeDc0UjlVM09uTWowSTk4clYyazhrRFdmR0VwbG4zVkM3TTF1eDZ2LUJPZ3k4VjIxY3lRS3FqSmR1clBlUmQ5LWIxbkw1ZVJqUHhtRUNybDNzTmNFZ0xXbS1tNm13bEI5a3RDYkV1MkpZMGM5dXI0bjBlYlRDSHBVOWx4U0lZaXlSeUI2LW1qZjRHRFZtTEF6Yjd2ZTRBUHlibDJ30gHbAUFVX3lxTE51eTlQaTMxNUNmZ25NUndSZXdwS09qTzk4UTdCR3Ytc0V6c3RPeGJNcGxWRzhxMW9hRHUtdnRTaHNVWkpYZmxySDUweGlTQ0d2QXI0aWRjY3oyR2pWS2JxckRBZUh5NDBybTdsbGdIaUxkdjNsRmk0YVVaS3NzaUdsZUhZOVhmSEN2YmU3S20tMk9nVERCMHNvRHIxM29QdzQ0ajhUSlR5VU5pbFpFNzRCZzhDVXRGUjJfQktCaWkwbTNQYVgtU2hQRTdYd3VDZDE4NjB2UnlVQjZ3NA?oc=5&hl=fr&gl=FR&ceid=FR:fr",
+   "url_propre": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUWxsM2s1QXRjOXJrdTJHTzl3aVRXMkU3SFR0eVVfSThPSjVxdFJJbVp0OXB4eTd0VUZOeDc0UjlVM09uTWowSTk4clYyazhrRFdmR0VwbG4zVkM3TTF1eDZ2LUJPZ3k4VjIxY3lRS3FqSmR1clBlUmQ5LWIxbkw1ZVJqUHhtRUNybDNzTmNFZ0xXbS1tNm13bEI5a3RDYkV1MkpZMGM5dXI0bjBlYlRDSHBVOWx4U0lZaXlSeUI2LW1qZjRHRFZtTEF6Yjd2ZTRBUHlibDJ30gHbAUFVX3lxTE51eTlQaTMxNUNmZ25NUndSZXdwS09qTzk4UTdCR3Ytc0V6c3RPeGJNcGxWRzhxMW9hRHUtdnRTaHNVWkpYZmxySDUweGlTQ0d2QXI0aWRjY3oyR2pWS2JxckRBZUh5NDBybTdsbGdIaUxkdjNsRmk0YVVaS3NzaUdsZUhZOVhmSEN2YmU3S20tMk9nVERCMHNvRHIxM29QdzQ0ajhUSlR5VU5pbFpFNzRCZzhDVXRGUjJfQktCaWkwbTNQYVgtU2hQRTdYd3VDZDE4NjB2UnlVQjZ3NA?oc=5&hl=fr&gl=FR&ceid=FR%3Afr",
+   "date_publication": "2026-12-07T09:15:00+00:00",
+   "vu_le": "2026-12-07T09:45:00.739714+00:00",
+   "resume": ""
+  },
+  {
+   "titre": "AllianzGI et Amundi anticipent une Fed toujours offensive - Zonebourse Suisse",
+   "source": "ZoneBourse",
+   "theme": "Bourse / Marchés",
+   "couleur": "FFD966",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU3lfQ2tnbHBKdTctWlR5ZVlEam1nckNUV1Bnd3pfVl9mYkNmcEtocDRRdGJNMVQxMjVBYTQ1WjU0ZjFzOWRLME1fSHAxNGZoZ0hka3FFX2xfQjdwUzBfLS0xc3dHSUxtWGJxLTZrNVh2WjQwU3JvZHB4M1Y1S09KM3NwR1pIYnU3bENMMTYyNkdFMUM2UFlOd2g0MVVtQUI1QWo1QkFPVGdFR3BIZDN1N3JKQU9jejBq?oc=5&hl=fr&gl=FR&ceid=FR:fr",
+   "url_propre": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU3lfQ2tnbHBKdTctWlR5ZVlEam1nckNUV1Bnd3pfVl9mYkNmcEtocDRRdGJNMVQxMjVBYTQ1WjU0ZjFzOWRLME1fSHAxNGZoZ0hka3FFX2xfQjdwUzBfLS0xc3dHSUxtWGJxLTZrNVh2WjQwU3JvZHB4M1Y1S09KM3NwR1pIYnU3bENMMTYyNkdFMUM2UFlOd2g0MVVtQUI1QWo1QkFPVGdFR3BIZDN1N3JKQU9jejBq?oc=5&hl=fr&gl=FR&ceid=FR%3Afr",
+   "date_publication": "2026-12-07T09:14:15+00:00",
+   "vu_le": "2026-12-07T09:45:01.662266+00:00",
+   "resume": ""
+  },
+  {
+   "titre": "Vincent Bolloré : les dessous d’un empire portuaire africain - Boursorama",
+   "source": "Boursorama",
+   "theme": "Finance / Economie (général)",
+   "couleur": "D9D9D9",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNT1U4QURZWjF3Si1aTzJoeHpxaHp1N05fbHhGMGpvemxvOGY2S3czdjh4WHZzSmFvLWRPNUZnNHU5YUlZb1pmZEdYRE9mZmJJRk5vc0pwdlRhd0s2X3g2a1pZZmpwYjJsR2RzZ0FURW9CQ2o2ZjJVa01aRVJYc3ZzY1ZqN1I4NS0wemR0SDZiTHdBdkdZYXU2LXNObm0wMVdFRzVMRHI0YjdCa1o5UnNfMDJ0Tk1CTlkyXzdBbXphWGhIMnBibEZYMkRBTUI5aVJaR1HSAdcBQVVfeXFMTUlKOTdBcTQwRmc0LTRIa25OaFRmbFZ2WnQzSkNBaXV0QUJJQldHWWc2VHpHUjhRN2F5TVY4N0FHeDhyQWZfb0J2Y1phamVLX3VsWkdYWm9EY21TWXhYYkE1WmlGWmp6Q01PZWhQUlBpcTFoNms0YWJpcklGMGlBMGZnbGdiZkt0Vi0wa2hwNURuTTc3dEdyY3FjZ0xHUkFOYXFlR0hSSHRPb3VVN2VsX0tIbjNmTllPZjFFOVFTRXlXb2c3UHJxX3N2Y2tGcUJiMDR5M0NEa3M?oc=5&hl=fr&gl=FR&ceid=FR:fr",
+   "url_propre": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNT1U4QURZWjF3Si1aTzJoeHpxaHp1N05fbHhGMGpvemxvOGY2S3czdjh4WHZzSmFvLWRPNUZnNHU5YUlZb1pmZEdYRE9mZmJJRk5vc0pwdlRhd0s2X3g2a1pZZmpwYjJsR2RzZ0FURW9CQ2o2ZjJVa01aRVJYc3ZzY1ZqN1I4NS0wemR0SDZiTHdBdkdZYXU2LXNObm0wMVdFRzVMRHI0YjdCa1o5UnNfMDJ0Tk1CTlkyXzdBbXphWGhIMnBibEZYMkRBTUI5aVJaR1HSAdcBQVVfeXFMTUlKOTdBcTQwRmc0LTRIa25OaFRmbFZ2WnQzSkNBaXV0QUJJQldHWWc2VHpHUjhRN2F5TVY4N0FHeDhyQWZfb0J2Y1phamVLX3VsWkdYWm9EY21TWXhYYkE1WmlGWmp6Q01PZWhQUlBpcTFoNms0YWJpcklGMGlBMGZnbGdiZkt0Vi0wa2hwNURuTTc3dEdyY3FjZ0xHUkFOYXFlR0hSSHRPb3VVN2VsX0tIbjNmTllPZjFFOVFTRXlXb2c3UHJxX3N2Y2tGcUJiMDR5M0NEa3M?oc=5&hl=fr&gl=FR&ceid=FR%3Afr",
+   "date_publication": "2026-12-07T09:01:25+00:00",
+   "vu_le": "2026-12-07T09:45:00.581733+00:00",
+   "resume": ""
+  },
+  {
+   "titre": "L’IA accélère la recherche dans les laboratoires pharmaceutiques, sans encore réaliser de miracles",
+   "source": "Le Monde Economie",
+   "theme": "Finance / Economie (général)",
+   "couleur": "D9D9D9",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/07/l-ia-accelere-la-recherche-dans-les-laboratoires-pharmaceutiques-sans-encore-realiser-de-miracles_6819089_3234.html",
+   "url_propre": "https://www.lemonde.fr/economie/article/2026/12/07/l-ia-accelere-la-recherche-dans-les-laboratoires-pharmaceutiques-sans-encore-realiser-de-miracles_6819089_3234.html",
+   "date_publication": "2026-12-07T09:00:10+00:00",
+   "vu_le": "2026-12-07T09:45:00.000548+00:00",
+   "resume": "Votre trafic a Ã©tÃ© identifiÃ© comme automatisÃ© (bot). Si vous Ãªtes partenaire autorisÃ©, abonnÃ© au Monde, ou si vous souhaitez obtenir une autorisation dâaccÃ¨s Ã ce contenu, merci de contacter : licensing[@]groupelemonde.fr en joignant une copie de cette page dâerreur, incluant votre adresse I"
+  },
+  {
+   "titre": "La Bourse de Paris prudente, entre Fed et IA - Boursorama",
+   "source": "Boursorama",
+   "theme": "Bourse / Marchés",
+   "couleur": "FFD966",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQjZBZkZxLWV5b25udXVNS0tXX1RNb2s5RHhFLVN2WTJ5MGJDeVMyeDl1Yk1QWlR4M0piVTRFcE0xUGNCMVBaLS1TVWF2RWhVQmtkZmdVeXcyTW5uQklnSEFpNHI2V3k0R25LNFcxOVFndHFiY21Cc3pHeDZmZ2NHY2N0UThRbkVuRjF6WU5EUnVEWndsX1lUSTNjMy1rcFFuMGJ6T18yWDY0cjBmSl9kdi1PaVRaYzlkbTV3U1dn0gHDAUFVX3lxTE1DY1VoeHJhbHpaZmRZY2ZFRnpYd1UzRmVwcldDMS1sUGJ0SEVSRzhCVnE5WVBtU3VNaTN5MkZLaUtmWFhLdmlZNW1oNjA1TTJNeUhwMVF6cE9PWXJHejgyZTZReVZhcElNNUJKM0VoaS16OUt2dk4zQ3VmQjdURlBvTXhRS3BHdGNEOXpNZ25DOHE4a0ZiS2JiaVFJQkwxR0ZsWUkyTlF1Z1YxblE2TGhTM3gyNTR5LW1KNXNQYzV2QjY0cw?oc=5&hl=fr&gl=FR&ceid=FR:fr",
+   "url_propre": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQjZBZkZxLWV5b25udXVNS0tXX1RNb2s5RHhFLVN2WTJ5MGJDeVMyeDl1Yk1QWlR4M0piVTRFcE0xUGNCMVBaLS1TVWF2RWhVQmtkZmdVeXcyTW5uQklnSEFpNHI2V3k0R25LNFcxOVFndHFiY21Cc3pHeDZmZ2NHY2N0UThRbkVuRjF6WU5EUnVEWndsX1lUSTNjMy1rcFFuMGJ6T18yWDY0cjBmSl9kdi1PaVRaYzlkbTV3U1dn0gHDAUFVX3lxTE1DY1VoeHJhbHpaZmRZY2ZFRnpYd1UzRmVwcldDMS1sUGJ0SEVSRzhCVnE5WVBtU3VNaTN5MkZLaUtmWFhLdmlZNW1oNjA1TTJNeUhwMVF6cE9PWXJHejgyZTZReVZhcElNNUJKM0VoaS16OUt2dk4zQ3VmQjdURlBvTXhRS3BHdGNEOXpNZ25DOHE4a0ZiS2JiaVFJQkwxR0ZsWUkyTlF1Z1YxblE2TGhTM3gyNTR5LW1KNXNQYzV2QjY0cw?oc=5&hl=fr&gl=FR&ceid=FR%3Afr",
+   "date_publication": "2026-12-07T08:59:35+00:00",
+   "vu_le": "2026-12-07T09:45:00.584839+00:00",
+   "resume": ""
+  },
+  {
+   "titre": "Une initiation de broker fait grimper Vienna Insurance - Zonebourse Suisse",
+   "source": "ZoneBourse",
+   "theme": "Bourse / Marchés",
+   "couleur": "FFD966",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVGdBeDBwbUdQeF9VZzRfcHJXNDBfeVRpc3E1TTNuUEZIMnZ6VzBVTFNreFZKdGJEYjVhLUMycWpSX0xYbFVPUTRnSFdfazY5UDJsakxZQnZ3Xzk4SlViM2NFUG1hSXBmZUhfTGVmaFBSSlkzOEZmd0Q2d2FSc2Q1MVZNX0Zac0ppM1JFOE9vVi13SnpvUWxyRUhPdjVOd0VaRl80aVdYNk8zYVpGQUhOYjJTZDA?oc=5&hl=fr&gl=FR&ceid=FR:fr",
+   "url_propre": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVGdBeDBwbUdQeF9VZzRfcHJXNDBfeVRpc3E1TTNuUEZIMnZ6VzBVTFNreFZKdGJEYjVhLUMycWpSX0xYbFVPUTRnSFdfazY5UDJsakxZQnZ3Xzk4SlViM2NFUG1hSXBmZUhfTGVmaFBSSlkzOEZmd0Q2d2FSc2Q1MVZNX0Zac0ppM1JFOE9vVi13SnpvUWxyRUhPdjVOd0VaRl80aVdYNk8zYVpGQUhOYjJTZDA?oc=5&hl=fr&gl=FR&ceid=FR%3Afr",
+   "date_publication": "2026-12-07T08:57:16+00:00",
+   "vu_le": "2026-12-07T09:45:01.404202+00:00",
+   "resume": ""
+  },
+  {
+   "titre": "Wall Street begins 23-hour trading",
+   "source": "Financial Times",
+   "theme": "Bourse / Marchés",
+   "couleur": "FFD966",
+   "url": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1",
+   "url_propre": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1",
+   "date_publication": "2026-12-07T08:45:43+00:00",
+   "vu_le": "2026-12-07T09:45:00.244797+00:00",
+   "resume": "Security verification Reviewing the security of your connection For help please visit help.ft.com. We apologise for any inconvenience. The following information can help our support team to resolve this issue. - Error code CG000 / 403 - Request ID a66298504f929cc0"
+  },
+  {
+   "titre": "Hilton implante sa marque de luxe lifestyle NoMad à Singapour - Zonebourse Suisse",
+   "source": "ZoneBourse",
+   "theme": "Bourse / Marchés",
+   "couleur": "FFD966",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVlIwTVE1NXI1V25KbVV1VmtLTFl4TzJGUXRTUWZTWUpIQS03anN6VGZfZ0dsQzBhZU4zdWVyeFN3ZFJLTUN3WjFaNkFjOVlXSi1BZDFuZlpXcW9oNTFTQVJPWWYzczdUaWNhMDBPNnZXZ3otTmp2NWY0MEpTNVp2Y2RoZjVNZ1Z5VVBFQ2pNQTJMQWdwUE95dWxXTEFkU2p2Vm9aTVVyalBOeC1vMjZVQmRjRkxfTVhLSERscWJ3?oc=5&hl=fr&gl=FR&ceid=FR:fr",
+   "url_propre": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVlIwTVE1NXI1V25KbVV1VmtLTFl4TzJGUXRTUWZTWUpIQS03anN6VGZfZ0dsQzBhZU4zdWVyeFN3ZFJLTUN3WjFaNkFjOVlXSi1BZDFuZlpXcW9oNTFTQVJPWWYzczdUaWNhMDBPNnZXZ3otTmp2NWY0MEpTNVp2Y2RoZjVNZ1Z5VVBFQ2pNQTJMQWdwUE95dWxXTEFkU2p2Vm9aTVVyalBOeC1vMjZVQmRjRkxfTVhLSERscWJ3?oc=5&hl=fr&gl=FR&ceid=FR%3Afr",
+   "date_publication": "2026-12-07T08:45:15+00:00",
+   "vu_le": "2026-12-07T09:45:01.450983+00:00",
+   "resume": ""
+  },
+  {
+   "titre": "L'Europe ouvre en baisse, plombée par la tech et la défense avant les banques centrales - Boursorama",
+   "source": "Boursorama",
+   "theme": "International",
+   "couleur": "F4B183",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQNEJQRjZKckdoT0VCTmVjY0FJd3RHOTRLM3dERUNNcTdBWmpISDdlc0tLbE1sV2N2UERDZWwzUTQ2M3liNHJ5T2hBWm9xZEtHN0lnZG1xbS1hdFIwYy1YOVhvYmRBeW9nZU11M0RWTWF3YzFlT1FVV2c4MVVIWlpUaFBscGJkWVNJVjA1bmRjZFh2YXFoRjlrekMzREwtME1Hdm9SMDExTng5eWdqRjFzQmR2OWJGdUFBcXFMbkhsRjBoWUhvR2VJV3pIQXB2TlZxbWZDUWFFRWtFQXRTUUgzSzZCVFdPeGVhbVg5blVRZXNRQjhBLWZ30gH8AUFVX3lxTE9DNmxQakdhTFVSZVg2M2xXWXlTWUZWTnVIZW1MZkNnOE0yS2pRN0Q0R0FQc0RrZkNxU0ZyUjloWkJwdHM2RkxtZUZuV0dwUUdWcDFNZTM4eUMtQ1FNTWR6b3FsU3Jpa0NNWWUxVEdqV2hRSjdTZTVaYjBsVXJPV3ROelc5bjVNUmpWLUxqZFMxMFdpamNKSjF1cmx3OHM1UjBJRnAwSGdqcVdfWTR2TWY0T24zM2d6MDJTaUI3a0xPYTlkTU9tdFZncDdFM05uVlJGQll6cVlCZDdfeklVSmdtckVaN2Z3TlZnaGVzMDVwa0hPUnc0MjJfc1JaQw?oc=5&hl=fr&gl=FR&ceid=FR:fr",
+   "url_propre": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQNEJQRjZKckdoT0VCTmVjY0FJd3RHOTRLM3dERUNNcTdBWmpISDdlc0tLbE1sV2N2UERDZWwzUTQ2M3liNHJ5T2hBWm9xZEtHN0lnZG1xbS1hdFIwYy1YOVhvYmRBeW9nZU11M0RWTWF3YzFlT1FVV2c4MVVIWlpUaFBscGJkWVNJVjA1bmRjZFh2YXFoRjlrekMzREwtME1Hdm9SMDExTng5eWdqRjFzQmR2OWJGdUFBcXFMbkhsRjBoWUhvR2VJV3pIQXB2TlZxbWZDUWFFRWtFQXRTUUgzSzZCVFdPeGVhbVg5blVRZXNRQjhBLWZ30gH8AUFVX3lxTE9DNmxQakdhTFVSZVg2M2xXWXlTWUZWTnVIZW1MZkNnOE0yS2pRN0Q0R0FQc0RrZkNxU0ZyUjloWkJwdHM2RkxtZUZuV0dwUUdWcDFNZTM4eUMtQ1FNTWR6b3FsU3Jpa0NNWWUxVEdqV2hRSjdTZTVaYjBsVXJPV3ROelc5bjVNUmpWLUxqZFMxMFdpamNKSjF1cmx3OHM1UjBJRnAwSGdqcVdfWTR2TWY0T24zM2d6MDJTaUI3a0xPYTlkTU9tdFZncDdFM05uVlJGQll6cVlCZDdfeklVSmdtckVaN2Z3TlZnaGVzMDVwa0hPUnc0MjJfc1JaQw?oc=5&hl=fr&gl=FR&ceid=FR%3Afr",
+   "date_publication": "2026-12-07T08:44:42+00:00",
+   "vu_le": "2026-12-07T09:45:00.776001+00:00",
+   "resume": ""
+  },
+  {
+   "titre": "Rheinmetall décroche un contrat majeur auprès de l'armée allemande - Zonebourse Suisse",
+   "source": "ZoneBourse",
+   "theme": "Bourse / Marchés",
+   "couleur": "FFD966",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNd2dJeC02OEhxZTlRZUtnWUU2ajM2OGIyUXkwbF9WdG5odzZlSDI2aDVkQ3gzQTZsZl91RUYwZDdpdXlKWTgweGFKZ242UWk2QUpWWldBUHNOaVBCMWxORWk5a0JrQXZPYUp2eks0T2dJckg1MnJJLS1XNTFabDdId1MwMzRWS3FiWTBkLS1KWDJVak9zNDZKTUkycWZ1OUVqdm5UV0NOWEJ2Zld4OTduQ2NqZHFwY0RGdGVicTN2bi11ZkN3?oc=5&hl=fr&gl=FR&ceid=FR:fr",
+   "url_propre": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNd2dJeC02OEhxZTlRZUtnWUU2ajM2OGIyUXkwbF9WdG5odzZlSDI2aDVkQ3gzQTZsZl91RUYwZDdpdXlKWTgweGFKZ242UWk2QUpWWldBUHNOaVBCMWxORWk5a0JrQXZPYUp2eks0T2dJckg1MnJJLS1XNTFabDdId1MwMzRWS3FiWTBkLS1KWDJVak9zNDZKTUkycWZ1OUVqdm5UV0NOWEJ2Zld4OTduQ2NqZHFwY0RGdGVicTN2bi11ZkN3?oc=5&hl=fr&gl=FR&ceid=FR%3Afr",
+   "date_publication": "2026-12-07T08:39:21+00:00",
+   "vu_le": "2026-12-07T09:45:01.452367+00:00",
+   "resume": ""
+  },
+  {
+   "titre": "Forum Bourse CAC 40 - 07/12/2026 09:38:44 - File fibo dragon cac et dax du 7/12 - Boursorama",
+   "source": "Boursorama",
+   "theme": "Bourse / Marchés",
+   "couleur": "FFD966",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBadmQxTE1hT2lzSmJpdC1mUElOcldtUjh5OUxzVXBxeVdLMlJpaE9EUHljTllXOGJOYllELXZ1eTRsNlNpYXhQZG9OcG92SV9DTHhyQzFYb1gzQm5mUnVIaFNLZnJqR0hjOVU3NERZLUFlQQ?oc=5&hl=fr&gl=FR&ceid=FR:fr",
+   "url_propre": "https://news.google.com/rss/articles/CBMickFVX3lxTFBadmQxTE1hT2lzSmJpdC1mUElOcldtUjh5OUxzVXBxeVdLMlJpaE9EUHljTllXOGJOYllELXZ1eTRsNlNpYXhQZG9OcG92SV9DTHhyQzFYb1gzQm5mUnVIaFNLZnJqR0hjOVU3NERZLUFlQQ?oc=5&hl=fr&gl=FR&ceid=FR%3Afr",
+   "date_publication": "2026-12-07T08:38:44+00:00",
+   "vu_le": "2026-12-07T09:45:00.546477+00:00",
+   "resume": ""
+  },
+  {
+   "titre": "Rheinmetall décroche un contrat majeur auprès de l'armée allemande - Boursorama",
+   "source": "Boursorama",
+   "theme": "Finance / Economie (général)",
+   "couleur": "D9D9D9",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUFdlbGp5dGt5aHN3dElRTkdoTXBEcGxLZXloaHVPQWQ0UmZoSUFDellNY09OWWF5STJQcWdHdVBqZnZ2Zk9kNG9udnU0dDhCdmJsSTdVNGNYZ0VXMlpHdjJXQlpZV1ZKZFdGLWJway14ejZZUFBUY0MzcnFIc2p6cEdneGZsRzlNR3pfY21FTXdQVVp4YlhsYWdmWV9iOE5XekdHOEkxM3VhNjdsdzNTRC0tOHhxMUpUU1NpTHZmcEN1WTFLRDFfUjJsV2lBcE01RlRySzR3eWZrZ0Fv0gHiAUFVX3lxTE82bzZEdVhtcVRlRl8xS2pJaXpNcVQ1bzVFbEViZHNpb2YxX2RvRFlJdzFfcmwyaHlFWC10WDlPSEt4ZmUyc09mOHZ2a1JpT0c3UzN5VmZ3aURoX1NibF9mOS13bll5MEd2REZXNnI2bUNra29pNE9PVGd4NUtCcGVaZVpxamJvOE1BRWUtMUZBNnhZemU5WGtIU3hMRVFrVnBKSDFSRzlDX1VnbFpjSE1lUWU0Y05lN0RDZ2hLS1EzTEF6V0xsZS1VWWMzNzEtV0puM183b0stc2VHMUZPcGcySWc?oc=5&hl=fr&gl=FR&ceid=FR:fr",
+   "url_propre": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUFdlbGp5dGt5aHN3dElRTkdoTXBEcGxLZXloaHVPQWQ0UmZoSUFDellNY09OWWF5STJQcWdHdVBqZnZ2Zk9kNG9udnU0dDhCdmJsSTdVNGNYZ0VXMlpHdjJXQlpZV1ZKZFdGLWJway14ejZZUFBUY0MzcnFIc2p6cEdneGZsRzlNR3pfY21FTXdQVVp4YlhsYWdmWV9iOE5XekdHOEkxM3VhNjdsdzNTRC0tOHhxMUpUU1NpTHZmcEN1WTFLRDFfUjJsV2lBcE01RlRySzR3eWZrZ0Fv0gHiAUFVX3lxTE82bzZEdVhtcVRlRl8xS2pJaXpNcVQ1bzVFbEViZHNpb2YxX2RvRFlJdzFfcmwyaHlFWC10WDlPSEt4ZmUyc09mOHZ2a1JpT0c3UzN5VmZ3aURoX1NibF9mOS13bll5MEd2REZXNnI2bUNra29pNE9PVGd4NUtCcGVaZVpxamJvOE1BRWUtMUZBNnhZemU5WGtIU3hMRVFrVnBKSDFSRzlDX1VnbFpjSE1lUWU0Y05lN0RDZ2hLS1EzTEF6V0xsZS1VWWMzNzEtV0puM183b0stc2VHMUZPcGcySWc?oc=5&hl=fr&gl=FR&ceid=FR%3Afr",
+   "date_publication": "2026-12-07T08:37:00+00:00",
+   "vu_le": "2026-12-07T09:45:00.792159+00:00",
+   "resume": ""
+  },
+  {
+   "titre": "Le patron de Benefit Systems démissionne, le titre recule à Varsovie - Zonebourse Suisse",
+   "source": "ZoneBourse",
+   "theme": "Bourse / Marchés",
+   "couleur": "FFD966",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOajA1dmdIZVdELWRKZDMtOUZDckVrdWgtWkNsa1Rmd1BfeUR0a3M2Rl9vYWcxRUFDSWZaa21sLXZ2MDNpNGUwMFVrd1RnWjVLR2RISk9pTUdMRURMSk5YUmdHYnN6M3BYR1Q0V0hxRll2NE01aDQzdUNFWUtQNVQwZkpWUk5wSFgzOGJabjQ2REFLTXdraE5CTXVaSVczeWY4VldEeHd2alhJck5DRFZEZ2dTVGxOVDd1QmRpTDR0blBuMFJCclE?oc=5&hl=fr&gl=FR&ceid=FR:fr",
+   "url_propre": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOajA1dmdIZVdELWRKZDMtOUZDckVrdWgtWkNsa1Rmd1BfeUR0a3M2Rl9vYWcxRUFDSWZaa21sLXZ2MDNpNGUwMFVrd1RnWjVLR2RISk9pTUdMRURMSk5YUmdHYnN6M3BYR1Q0V0hxRll2NE01aDQzdUNFWUtQNVQwZkpWUk5wSFgzOGJabjQ2REFLTXdraE5CTXVaSVczeWY4VldEeHd2alhJck5DRFZEZ2dTVGxOVDd1QmRpTDR0blBuMFJCclE?oc=5&hl=fr&gl=FR&ceid=FR%3Afr",
+   "date_publication": "2026-12-07T08:36:25+00:00",
+   "vu_le": "2026-12-07T09:45:01.441994+00:00",
+   "resume": ""
+  },
+  {
+   "titre": "Nordex décroche une commande pour dix éoliennes en Basse-Saxe - Zonebourse Suisse",
+   "source": "ZoneBourse",
+   "theme": "Bourse / Marchés",
+   "couleur": "FFD966",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSjJFdWc4ajBzblp3YkNneUI4ZXM4amxiUVNfSHQ2amM5R1lRMnhjeWUyVFN1RzllTmFtejN4OHRiUUY2Y1NINFhHX2FJdGJfVjRFYWQ2TmNEUER1dTF5OG9Cc0VvVDBPODBNbjhXQjZyNy0za3gtVm02QkYxUHJKX0ZfYk5Zd2Q1STY2SGNhaE9SUk50WC1xcHd3MEhGTGNUWW1WNnhUekswU2dPdXFubThxaEIwbEZTSVRqUUV3?oc=5&hl=fr&gl=FR&ceid=FR:fr",
+   "url_propre": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSjJFdWc4ajBzblp3YkNneUI4ZXM4amxiUVNfSHQ2amM5R1lRMnhjeWUyVFN1RzllTmFtejN4OHRiUUY2Y1NINFhHX2FJdGJfVjRFYWQ2TmNEUER1dTF5OG9Cc0VvVDBPODBNbjhXQjZyNy0za3gtVm02QkYxUHJKX0ZfYk5Zd2Q1STY2SGNhaE9SUk50WC1xcHd3MEhGTGNUWW1WNnhUekswU2dPdXFubThxaEIwbEZTSVRqUUV3?oc=5&hl=fr&gl=FR&ceid=FR%3Afr",
+   "date_publication": "2026-12-07T08:34:11+00:00",
+   "vu_le": "2026-12-07T09:45:01.631449+00:00",
+   "resume": ""
+  },
+  {
+   "titre": "A Pithiviers, l’usine Orgapharm, fragilisée par la concurrence asiatique et par la hausse des coûts de l’énergie, condamnée à la fermeture",
+   "source": "Le Monde Economie",
+   "theme": "Finance / Economie (général)",
+   "couleur": "D9D9D9",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/07/a-pithiviers-l-usine-orgapharm-fragilisee-par-la-concurrence-asiatique-et-par-la-hausse-des-couts-de-l-energie-condamnee-a-la-fermeture_6819086_3234.html",
+   "url_propre": "https://www.lemonde.fr/economie/article/2026/12/07/a-pithiviers-l-usine-orgapharm-fragilisee-par-la-concurrence-asiatique-et-par-la-hausse-des-couts-de-l-energie-condamnee-a-la-fermeture_6819086_3234.html",
+   "date_publication": "2026-12-07T08:30:03+00:00",
+   "vu_le": "2026-12-07T09:44:59.993467+00:00",
+   "resume": "Votre trafic a Ã©tÃ© identifiÃ© comme automatisÃ© (bot). Si vous Ãªtes partenaire autorisÃ©, abonnÃ© au Monde, ou si vous souhaitez obtenir une autorisation dâaccÃ¨s Ã ce contenu, merci de contacter : licensing[@]groupelemonde.fr en joignant une copie de cette page dâerreur, incluant votre adresse I"
+  },
+  {
+   "titre": "BBVA annule 40,2 millions d'actions autodétenues - Zonebourse Suisse",
+   "source": "ZoneBourse",
+   "theme": "Bourse / Marchés",
+   "couleur": "FFD966",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdHIwMGtpNDlMcG9Da0lzNFVPMHg1U08wMHBUZlZMRWk5NUNwMFB6al9IRXhfS3E0dUlQeVVtYjFrVEZobU04Tm1uekM5R1ZSYWNjbHdqRWVZVk9OOHRTRmRsODJ2ejlKOHVSbWxreElvUnQ1LS1VY1YxbVlJNmJ2cThwNk1qRlM2bFNENGJlNnZiaXZ0ZlNlaWtMSG1fSmpab3FjRk53MDRTUExW?oc=5&hl=fr&gl=FR&ceid=FR:fr",
+   "url_propre": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdHIwMGtpNDlMcG9Da0lzNFVPMHg1U08wMHBUZlZMRWk5NUNwMFB6al9IRXhfS3E0dUlQeVVtYjFrVEZobU04Tm1uekM5R1ZSYWNjbHdqRWVZVk9OOHRTRmRsODJ2ejlKOHVSbWxreElvUnQ1LS1VY1YxbVlJNmJ2cThwNk1qRlM2bFNENGJlNnZiaXZ0ZlNlaWtMSG1fSmpab3FjRk53MDRTUExW?oc=5&hl=fr&gl=FR&ceid=FR%3Afr",
+   "date_publication": "2026-12-07T08:19:22+00:00",
+   "vu_le": "2026-12-07T09:45:01.649826+00:00",
+   "resume": ""
+  },
+  {
+   "titre": "Les Bourses européennes ouvrent prudemment - Boursorama",
+   "source": "Boursorama",
+   "theme": "Bourse / Marchés",
+   "couleur": "FFD966",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZk1RYlM5WmFEdHZFVGloUTNDUEpYblFOdDJ5U1JrZ3BZeVJFZTZySUk3d213am1FUTl3OHVNeXJfQVczNEtEbmFWcFJRUDVXYjZSckM3VXFrSk5naUlES2VJVjM3WVo4cE5leXJ1S1lVdENrUGhoV0JWUzVpMUtLRVp5Sm1vemFaNmlDd0xHOWhCcnR0T0tCYUZuQ0Y3RDdSQ0FERmRDUm5rTC1ZR29hX09YWUJkTGxIU0FRd9IBwgFBVV95cUxNbzQ5ODBuMVRRRDE4WFhuMlFnSEpPTVI4YTVYSUJySlAxZmtWRXJUVGdERll2QUFXSnZmV2wzNmRSXzFMVkJrUEtJbEZKUHM4cW1vNUZnNmNUUWlqaklCaEtTQkdBUzNxVmZLYVRwdTBSMFdTeW10di14bmRQVDVqTS1oNTQ0Qks5amF3V0ZzbUZ1X01JWFFSUVgxTmFLMlZpSGxaMXpfbmVkMmlmQTdkWXplcEpHalY2bGViTUNzQ2Fydw?oc=5&hl=fr&gl=FR&ceid=FR:fr",
+   "url_propre": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZk1RYlM5WmFEdHZFVGloUTNDUEpYblFOdDJ5U1JrZ3BZeVJFZTZySUk3d213am1FUTl3OHVNeXJfQVczNEtEbmFWcFJRUDVXYjZSckM3VXFrSk5naUlES2VJVjM3WVo4cE5leXJ1S1lVdENrUGhoV0JWUzVpMUtLRVp5Sm1vemFaNmlDd0xHOWhCcnR0T0tCYUZuQ0Y3RDdSQ0FERmRDUm5rTC1ZR29hX09YWUJkTGxIU0FRd9IBwgFBVV95cUxNbzQ5ODBuMVRRRDE4WFhuMlFnSEpPTVI4YTVYSUJySlAxZmtWRXJUVGdERll2QUFXSnZmV2wzNmRSXzFMVkJrUEtJbEZKUHM4cW1vNUZnNmNUUWlqaklCaEtTQkdBUzNxVmZLYVRwdTBSMFdTeW10di14bmRQVDVqTS1oNTQ0Qks5amF3V0ZzbUZ1X01JWFFSUVgxTmFLMlZpSGxaMXpfbmVkMmlmQTdkWXplcEpHalY2bGViTUNzQ2Fydw?oc=5&hl=fr&gl=FR&ceid=FR%3Afr",
+   "date_publication": "2026-12-07T08:14:15+00:00",
+   "vu_le": "2026-12-07T09:45:00.780866+00:00",
+   "resume": ""
+  },
+  {
+   "titre": "Veolia dévoile un calculateur du coût du manque d'eau - Zonebourse Suisse",
+   "source": "ZoneBourse",
+   "theme": "Bourse / Marchés",
+   "couleur": "FFD966",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNekxiUlE1U2ZEX2FMWnJXd1NsNkxKcndVa3M0d3Vib3RnNmJxU25SQjN4SlpENVpKeXVEakJvN2gzd0dXSE9saFk0YVM2NFVma0JFZGZ3X1Frc2JqNldXX2owLW4tZGJDNjZEVWNhM2l2UHlqc0pXNi1MVG0zeHdXMGx4SWROdlZ0Z2JUUTVGU2xkMmZsaXdvN1JhSmJLOVlHSkg4bkJNZGZzNjNDeXY3NG43Zw?oc=5&hl=fr&gl=FR&ceid=FR:fr",
+   "url_propre": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNekxiUlE1U2ZEX2FMWnJXd1NsNkxKcndVa3M0d3Vib3RnNmJxU25SQjN4SlpENVpKeXVEakJvN2gzd0dXSE9saFk0YVM2NFVma0JFZGZ3X1Frc2JqNldXX2owLW4tZGJDNjZEVWNhM2l2UHlqc0pXNi1MVG0zeHdXMGx4SWROdlZ0Z2JUUTVGU2xkMmZsaXdvN1JhSmJLOVlHSkg4bkJNZGZzNjNDeXY3NG43Zw?oc=5&hl=fr&gl=FR&ceid=FR%3Afr",
+   "date_publication": "2026-12-07T08:02:20+00:00",
+   "vu_le": "2026-12-07T09:45:01.604324+00:00",
+   "resume": ""
+  },
+  {
+   "titre": "Des résultats positifs pour la DFS de Lithium de France (Arverne) - Zonebourse Suisse",
+   "source": "ZoneBourse",
+   "theme": "Bourse / Marchés",
+   "couleur": "FFD966",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeXVhdnh1elRUSUxBOGVkSXBZR3B6VmN5QkVjUjhYSlVzeDRNeV8tZEFnVU01YXNIZFlOM2VjcjlJazlJai0xYm5wVHIzc2NiWG1rTGQ1UVJsYkxIYTZScWxTWUxoRHUwM0VsVUZXX3FuM0RVNzRBMTZLYjZYQ3NfQm5SU1JYWXdqVUl6eDM4cGZQZWtYTm1DWlNzVWR1Rk1VYVl2d2FjM0VscmRRZFhUMEFTVVlYdnhNY1B0R1NIZEQ?oc=5&hl=fr&gl=FR&ceid=FR:fr",
+   "url_propre": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeXVhdnh1elRUSUxBOGVkSXBZR3B6VmN5QkVjUjhYSlVzeDRNeV8tZEFnVU01YXNIZFlOM2VjcjlJazlJai0xYm5wVHIzc2NiWG1rTGQ1UVJsYkxIYTZScWxTWUxoRHUwM0VsVUZXX3FuM0RVNzRBMTZLYjZYQ3NfQm5SU1JYWXdqVUl6eDM4cGZQZWtYTm1DWlNzVWR1Rk1VYVl2d2FjM0VscmRRZFhUMEFTVVlYdnhNY1B0R1NIZEQ?oc=5&hl=fr&gl=FR&ceid=FR%3Afr",
+   "date_publication": "2026-12-07T07:45:14+00:00",
+   "vu_le": "2026-12-07T09:45:01.564964+00:00",
+   "resume": ""
+  },
+  {
+   "titre": "Larcins, braquages, commandos de «voltigeurs»: à l’approche de Noël, les transporteurs routiers dans le viseur des réseaux criminels",
+   "source": "Le Figaro Economie",
+   "theme": "Bourse / Marchés",
+   "couleur": "FFD966",
+   "url": "https://www.lefigaro.fr/social/larcins-braquages-commandos-de-voltigeurs-a-l-approche-de-noel-les-transporteurs-routiers-dans-le-viseur-des-reseaux-criminels-20261207",
+   "url_propre": "https://www.lefigaro.fr/social/larcins-braquages-commandos-de-voltigeurs-a-l-approche-de-noel-les-transporteurs-routiers-dans-le-viseur-des-reseaux-criminels-20261207",
+   "date_publication": "2026-12-07T07:15:00+00:00",
+   "vu_le": "2026-12-07T09:44:59.813032+00:00",
+   "resume": "«Forcément, à l’approche de Noël, il y a une certaine angoisse parmi nos chauffeurs», reconnaît Jean-Christophe Goux, délégué national à l’action professionnelle de la Fédération nationale des transports routiers (FNTR). VRD / ADOBE STOCK Les fêtes de fin d’année font affluer des cargaisons de foie "
+  },
+  {
+   "titre": "Paris : les images des importantes inondations près de la tour Eiffel après la rupture d’une canalisation, le RER C perturbé",
+   "source": "Le Figaro Economie",
+   "theme": "Finance / Economie (général)",
+   "couleur": "D9D9D9",
+   "url": "https://www.lefigaro.fr/conjoncture/paris-les-images-d-importantes-inondations-pres-de-la-tour-eiffel-apres-la-rupture-d-une-canalisation-le-rer-c-perturbe-20261207",
+   "url_propre": "https://www.lefigaro.fr/conjoncture/paris-les-images-d-importantes-inondations-pres-de-la-tour-eiffel-apres-la-rupture-d-une-canalisation-le-rer-c-perturbe-20261207",
+   "date_publication": "2026-12-07T06:46:33+00:00",
+   "vu_le": "2026-12-07T09:44:59.682383+00:00",
+   "resume": "Paris : les images des importantes inondations près de la tour Eiffel après la rupture d’une canalisation, le RER C perturbé VIDÉO - Une rupture de canalisation a provoqué d’importantes inondations dans les 7e et 15e arrondissements de Paris, dimanche 6 décembre. Le trafic du RER C reste perturbé ce"
+  },
+  {
+   "titre": "Forum Bourse SOITEC - 07/12/2026 07:37:31 - Soitec détient un quasi-monopole sur les plaquettes Photonics-SOI - Boursorama",
+   "source": "Boursorama",
+   "theme": "Bourse / Marchés",
+   "couleur": "FFD966",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBnYlNCQzlHdnh6cTAtUThBeDQ1TjVFTmdYZWJ6dGo3TktLMGs5U29Pc2otV0t2MzZ3Zm1QRWt3Nl9tWEw5dmdxdkR6VEJxWHZyZE5FOUYxWlZuQXJuOXFUUFRGWG5aM245dGNHVmY1UG1Ydw?oc=5&hl=fr&gl=FR&ceid=FR:fr",
+   "url_propre": "https://news.google.com/rss/articles/CBMickFVX3lxTFBnYlNCQzlHdnh6cTAtUThBeDQ1TjVFTmdYZWJ6dGo3TktLMGs5U29Pc2otV0t2MzZ3Zm1QRWt3Nl9tWEw5dmdxdkR6VEJxWHZyZE5FOUYxWlZuQXJuOXFUUFRGWG5aM245dGNHVmY1UG1Ydw?oc=5&hl=fr&gl=FR&ceid=FR%3Afr",
+   "date_publication": "2026-12-07T06:37:31+00:00",
+   "vu_le": "2026-12-07T09:45:00.590880+00:00",
+   "resume": ""
+  },
+  {
+   "titre": "Les 3 bonnes raisons d’acheter l’action Legrand selon la société de gestion indépendante BDL Capital Management",
+   "source": "Le Figaro Bourse",
+   "theme": "Bourse / Marchés",
+   "couleur": "FFD966",
+   "url": "https://bourse.lefigaro.fr/actu-conseils/les-3-bonnes-raisons-d-acheter-l-action-legrand-selon-la-societe-de-gestion-independante-bdl-capital-management-20261207",
+   "url_propre": "https://bourse.lefigaro.fr/actu-conseils/les-3-bonnes-raisons-d-acheter-l-action-legrand-selon-la-societe-de-gestion-independante-bdl-capital-management-20261207",
+   "date_publication": "2026-12-07T06:02:00+00:00",
+   "vu_le": "2026-12-07T09:45:00.123899+00:00",
+   "resume": "BDL Capital Management avait déserté Legrand. Mais la gestion est revenue vers l’industriel français spécialiste des équipements électriques. Adobe / Figaro Bourse Chaque semaine, Le Figaro Patrimoine et Bourse relaie des informations confidentielles repérées dans les notes d’analystes pour vous aid"
+  },
+  {
+   "titre": "Forum Bourse NANOBIOTIX - 07/12/2026 06:52:54 - on rentre dans un entonnoir exponentiel... - Boursorama",
+   "source": "Boursorama",
+   "theme": "Bourse / Marchés",
+   "couleur": "FFD966",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zQWlmdThLWUtSa0s4d3g1aWluREprd0tRSnBuYk02WV9jbDl5Rk5HVDg3VFZsdUxpM2dvdEVLRmplMUxXbW41YnNyT3BTZnRTMWhmall3UkxtM3RFby1JRTZ5b3ZVZVZ3bTFWVEFoY2M5MkU?oc=5&hl=fr&gl=FR&ceid=FR:fr",
+   "url_propre": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zQWlmdThLWUtSa0s4d3g1aWluREprd0tRSnBuYk02WV9jbDl5Rk5HVDg3VFZsdUxpM2dvdEVLRmplMUxXbW41YnNyT3BTZnRTMWhmall3UkxtM3RFby1JRTZ5b3ZVZVZ3bTFWVEFoY2M5MkU?oc=5&hl=fr&gl=FR&ceid=FR%3Afr",
+   "date_publication": "2026-12-07T05:52:54+00:00",
+   "vu_le": "2026-12-07T09:45:00.592412+00:00",
+   "resume": ""
+  },
+  {
+   "titre": "L'Inde boit autant de vin en un an que la France en 8 jours: alors que les bouteilles y coûtent jusqu'à 10 fois plus cher, le ministre du Commerce s'envole pour New Delhi avant un accord très attendu - BFM",
+   "source": "BFM Business",
+   "theme": "Finance / Economie (général)",
+   "couleur": "D9D9D9",
+   "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxPYWpKNVZxRlh1LW50YmhRTzlfVFhGNUtJOWQ3Q3dKNUp6dFhfWnhJTG1iZURlTTNFZWQ5eGcyLWlvalV0WWdKSkktWXFocmtfd05OQW1sYnFya3dPRnVxRlRzcHFkYzZfTHpoR19GWlFLQUVzeWhsNk9vRmdBN2p4MHJ2d2RVZ3IxYnpoTXJyWjBMTXdqelVYbnYzM014U3NqdVI1aVlsS2hPRXVXSDNnUXBGcGRfOUktWkdQa2pzZGF0aWlLbzg5RGVyalVGMmRkb1V3ekdHbTlTV0pNUDdQemdMS2JkR3R6VzI3ZnllRllEcUJ5aDZ0Z1lOUnB1eFhONmVnc0NqNHRWYXg2UTgwZXBzZ0JSZ0l1RVFDaEh5Y1NFOVpFb1NmeXp6Zi1LaHRnVmRoUTVVYUZWa0VRQzdWbEJBZjNrYkczMGhDUEZmSTR5RkIxR0JjaGxiMlhHNVRBVi0xSkN1aUpvLUt0VDdrMkJXT3dyZHNEa2RMYUJIeVMzdWtfQU1FNw?oc=5&hl=fr&gl=FR&ceid=FR:fr",
+   "url_propre": "https://news.google.com/rss/articles/CBMiiANBVV95cUxPYWpKNVZxRlh1LW50YmhRTzlfVFhGNUtJOWQ3Q3dKNUp6dFhfWnhJTG1iZURlTTNFZWQ5eGcyLWlvalV0WWdKSkktWXFocmtfd05OQW1sYnFya3dPRnVxRlRzcHFkYzZfTHpoR19GWlFLQUVzeWhsNk9vRmdBN2p4MHJ2d2RVZ3IxYnpoTXJyWjBMTXdqelVYbnYzM014U3NqdVI1aVlsS2hPRXVXSDNnUXBGcGRfOUktWkdQa2pzZGF0aWlLbzg5RGVyalVGMmRkb1V3ekdHbTlTV0pNUDdQemdMS2JkR3R6VzI3ZnllRllEcUJ5aDZ0Z1lOUnB1eFhONmVnc0NqNHRWYXg2UTgwZXBzZ0JSZ0l1RVFDaEh5Y1NFOVpFb1NmeXp6Zi1LaHRnVmRoUTVVYUZWa0VRQzdWbEJBZjNrYkczMGhDUEZmSTR5RkIxR0JjaGxiMlhHNVRBVi0xSkN1aUpvLUt0VDdrMkJXT3dyZHNEa2RMYUJIeVMzdWtfQU1FNw?oc=5&hl=fr&gl=FR&ceid=FR%3Afr",
+   "date_publication": "2026-12-07T05:09:50+00:00",
+   "vu_le": "2026-12-07T09:45:00.978472+00:00",
+   "resume": ""
+  },
+  {
+   "titre": "Des dizaines de milliers de soldats en plus et une ville \"militaire\" de la taille de 116 terrains de football: la Russie agrandit ses installations sur tout le flanc nord-est de l’Otan - BFM",
+   "source": "BFM Business",
+   "theme": "Finance / Economie (général)",
+   "couleur": "D9D9D9",
+   "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQcDhWVktwZzI2cEVTWExack13ZVZqbjliVUxZeHFNdmZQSEtHd0dWN0hpSWtLcUd6MDZ3MmN4ZXQ2UmtOcW9HdTBXaU1vMDBDV1psVVBOUG9ZLXdUemRSbS1YWmVFa2hfZUs4VDNXbV9NdHFBRHpybjlRUTl6Q18tUHdvMldZMDhqRzBrTjBxal93c3lwMVJKalgyMk1Jbl9tTzdKSWZzOG85XzlKdHR1OEp5T1VWd09wSnhVZnBlaFFPNUM4eFlYNzIxanBRQ0gyc1Z4WUlqRVhXLXpUWEZHMFROVDRPUGJuV3g0MDJKdU5vaDh6MVR4U1FLOUFyblJZQmdWNjNBakNGaEk3eHVUYTN1M1JFR2FoRTBMNzR5T3MyemhxMUttRWxnUzdTNWZtaTVBbXJHT2kyMnA3c1VTZjFXNklpYUpPaXBvdjFvYmx6RVBrN2o3YW8xVG00XzZZWHdFcnlqOGZVVGx5dWc?oc=5&hl=fr&gl=FR&ceid=FR:fr",
+   "url_propre": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQcDhWVktwZzI2cEVTWExack13ZVZqbjliVUxZeHFNdmZQSEtHd0dWN0hpSWtLcUd6MDZ3MmN4ZXQ2UmtOcW9HdTBXaU1vMDBDV1psVVBOUG9ZLXdUemRSbS1YWmVFa2hfZUs4VDNXbV9NdHFBRHpybjlRUTl6Q18tUHdvMldZMDhqRzBrTjBxal93c3lwMVJKalgyMk1Jbl9tTzdKSWZzOG85XzlKdHR1OEp5T1VWd09wSnhVZnBlaFFPNUM4eFlYNzIxanBRQ0gyc1Z4WUlqRVhXLXpUWEZHMFROVDRPUGJuV3g0MDJKdU5vaDh6MVR4U1FLOUFyblJZQmdWNjNBakNGaEk3eHVUYTN1M1JFR2FoRTBMNzR5T3MyemhxMUttRWxnUzdTNWZtaTVBbXJHT2kyMnA3c1VTZjFXNklpYUpPaXBvdjFvYmx6RVBrN2o3YW8xVG00XzZZWHdFcnlqOGZVVGx5dWc?oc=5&hl=fr&gl=FR&ceid=FR%3Afr",
+   "date_publication": "2026-12-07T05:08:48+00:00",
+   "vu_le": "2026-12-07T09:45:00.967086+00:00",
+   "resume": ""
+  },
+  {
+   "titre": "The case for collective defined contribution pension schemes",
+   "source": "Financial Times",
+   "theme": "Finance / Economie (général)",
+   "couleur": "D9D9D9",
+   "url": "https://www.ft.com/content/f013fe97-75a8-4c54-a602-dff90ba95ab4?syn-25a6b1a6=1",
+   "url_propre": "https://www.ft.com/content/f013fe97-75a8-4c54-a602-dff90ba95ab4?syn-25a6b1a6=1",
+   "date_publication": "2026-12-07T05:00:25+00:00",
+   "vu_le": "2026-12-07T09:45:00.218635+00:00",
+   "resume": "Security verification Reviewing the security of your connection For help please visit help.ft.com. We apologise for any inconvenience. The following information can help our support team to resolve this issue. - Error code CG000 / 403 - Request ID a66298500b27286e"
+  },
+  {
+   "titre": "Economists expect back-to-back rate rises from Fed, FT poll shows",
+   "source": "Financial Times",
+   "theme": "Macroéconomie",
+   "couleur": "A9D18E",
+   "url": "https://www.ft.com/content/26ce9b75-1a84-4039-9ec7-9eea51f7d7b6?syn-25a6b1a6=1",
+   "url_propre": "https://www.ft.com/content/26ce9b75-1a84-4039-9ec7-9eea51f7d7b6?syn-25a6b1a6=1",
+   "date_publication": "2026-12-07T05:00:25+00:00",
+   "vu_le": "2026-12-07T09:45:00.304797+00:00",
+   "resume": "Security verification Reviewing the security of your connection For help please visit help.ft.com. We apologise for any inconvenience. The following information can help our support team to resolve this issue. - Error code CG000 / 403 - Request ID a662985088588417"
+  },
+  {
+   "titre": "UK will finally scrap paper shares next year in digital transformation",
+   "source": "Financial Times",
+   "theme": "Finance / Economie (général)",
+   "couleur": "D9D9D9",
+   "url": "https://www.ft.com/content/3af02ff4-2e0f-4468-8686-d31a0c927d39?syn-25a6b1a6=1",
+   "url_propre": "https://www.ft.com/content/3af02ff4-2e0f-4468-8686-d31a0c927d39?syn-25a6b1a6=1",
+   "date_publication": "2026-12-07T05:00:24+00:00",
+   "vu_le": "2026-12-07T09:45:00.293286+00:00",
+   "resume": "Security verification Reviewing the security of your connection For help please visit help.ft.com. We apologise for any inconvenience. The following information can help our support team to resolve this issue. - Error code CG000 / 403 - Request ID a6629850899ee047"
+  },
+  {
+   "titre": "Jean-Luc Mélenchon, quinze ans d’un rapport conflictuel aux médias",
+   "source": "Le Monde Economie",
+   "theme": "Finance / Economie (général)",
+   "couleur": "D9D9D9",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/07/jean-luc-melenchon-quinze-ans-d-un-rapport-conflictuel-aux-medias_6819072_3234.html",
+   "url_propre": "https://www.lemonde.fr/economie/article/2026/12/07/jean-luc-melenchon-quinze-ans-d-un-rapport-conflictuel-aux-medias_6819072_3234.html",
+   "date_publication": "2026-12-07T05:00:15+00:00",
+   "vu_le": "2026-12-07T09:45:00.097910+00:00",
+   "resume": "Votre trafic a Ã©tÃ© identifiÃ© comme automatisÃ© (bot). Si vous Ãªtes partenaire autorisÃ©, abonnÃ© au Monde, ou si vous souhaitez obtenir une autorisation dâaccÃ¨s Ã ce contenu, merci de contacter : licensing[@]groupelemonde.fr en joignant une copie de cette page dâerreur, incluant votre adresse I"
+  },
+  {
+   "titre": "Exercer plusieurs activités professionnelles, une pratique qui gagne du terrain, mais qui reste sous les radars des entreprises",
+   "source": "Le Monde Economie",
+   "theme": "Entreprises",
+   "couleur": "9DC3E6",
+   "url": "https://www.lemonde.fr/vie-au-travail/article/2026/12/07/la-pluriactivite-gagne-du-terrain-mais-reste-sous-les-radars-des-entreprises_6819070_6768900.html",
+   "url_propre": "https://www.lemonde.fr/vie-au-travail/article/2026/12/07/la-pluriactivite-gagne-du-terrain-mais-reste-sous-les-radars-des-entreprises_6819070_6768900.html",
+   "date_publication": "2026-12-07T05:00:15+00:00",
+   "vu_le": "2026-12-07T09:45:00.138747+00:00",
+   "resume": "Votre trafic a Ã©tÃ© identifiÃ© comme automatisÃ© (bot). Si vous Ãªtes partenaire autorisÃ©, abonnÃ© au Monde, ou si vous souhaitez obtenir une autorisation dâaccÃ¨s Ã ce contenu, merci de contacter : licensing[@]groupelemonde.fr en joignant une copie de cette page dâerreur, incluant votre adresse I"
+  },
+  {
+   "titre": "Greg Brockman: OpenAI’s leader-in-waiting",
+   "source": "Financial Times",
+   "theme": "Finance / Economie (général)",
+   "couleur": "D9D9D9",
+   "url": "https://www.ft.com/content/e75dabaf-1e94-41b7-8d85-8e10d5e69cf8?syn-25a6b1a6=1",
+   "url_propre": "https://www.ft.com/content/e75dabaf-1e94-41b7-8d85-8e10d5e69cf8?syn-25a6b1a6=1",
+   "date_publication": "2026-12-07T05:00:15+00:00",
+   "vu_le": "2026-12-07T09:45:00.223317+00:00",
+   "resume": "Security verification Reviewing the security of your connection For help please visit help.ft.com. We apologise for any inconvenience. The following information can help our support team to resolve this issue. - Error code CG000 / 403 - Request ID a662985009ea7f56"
+  },
+  {
+   "titre": "The bond yield that rules the world",
+   "source": "Financial Times",
+   "theme": "Finance / Economie (général)",
+   "couleur": "D9D9D9",
+   "url": "https://www.ft.com/content/1d222396-7af9-45f5-a2b7-92e50b906f67?syn-25a6b1a6=1",
+   "url_propre": "https://www.ft.com/content/1d222396-7af9-45f5-a2b7-92e50b906f67?syn-25a6b1a6=1",
+   "date_publication": "2026-12-07T05:00:06+00:00",
+   "vu_le": "2026-12-07T09:45:00.226506+00:00",
+   "resume": "Security verification Reviewing the security of your connection For help please visit help.ft.com. We apologise for any inconvenience. The following information can help our support team to resolve this issue. - Error code CG000 / 403 - Request ID a66298500bac823c"
+  },
+  {
+   "titre": "Russia’s A7 payments group met senior Ghanaians over gold-for-oil deal",
+   "source": "Financial Times",
+   "theme": "Finance / Economie (général)",
+   "couleur": "D9D9D9",
+   "url": "https://www.ft.com/content/c6cc10a7-b5c6-40ed-ab3d-a83438241730?syn-25a6b1a6=1",
+   "url_propre": "https://www.ft.com/content/c6cc10a7-b5c6-40ed-ab3d-a83438241730?syn-25a6b1a6=1",
+   "date_publication": "2026-12-07T05:00:06+00:00",
+   "vu_le": "2026-12-07T09:45:00.283842+00:00",
+   "resume": "Security verification Reviewing the security of your connection For help please visit help.ft.com. We apologise for any inconvenience. The following information can help our support team to resolve this issue. - Error code CG000 / 403 - Request ID a66298508eab4f53"
+  },
+  {
+   "titre": "La baisse en trompe-l’œil des tarifs bancaires pour 2027",
+   "source": "Le Monde Economie",
+   "theme": "Finance / Economie (général)",
+   "couleur": "D9D9D9",
+   "url": "https://www.lemonde.fr/argent/article/2026/12/07/la-baisse-en-trompe-l-il-des-tarifs-bancaires-pour-2027_6819067_1657007.html",
+   "url_propre": "https://www.lemonde.fr/argent/article/2026/12/07/la-baisse-en-trompe-l-il-des-tarifs-bancaires-pour-2027_6819067_1657007.html",
+   "date_publication": "2026-12-07T05:00:03+00:00",
+   "vu_le": "2026-12-07T09:45:00.139876+00:00",
+   "resume": "Votre trafic a Ã©tÃ© identifiÃ© comme automatisÃ© (bot). Si vous Ãªtes partenaire autorisÃ©, abonnÃ© au Monde, ou si vous souhaitez obtenir une autorisation dâaccÃ¨s Ã ce contenu, merci de contacter : licensing[@]groupelemonde.fr en joignant une copie de cette page dâerreur, incluant votre adresse I"
+  },
+  {
+   "titre": "A New York, Wall Street va fonctionner 23 heures sur 24 pour séduire les investisseurs étrangers et concurrencer les Bourses asiatiques",
+   "source": "Le Monde Economie",
+   "theme": "Bourse / Marchés",
+   "couleur": "FFD966",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/07/a-new-york-wall-street-va-fonctionner-23-heures-sur-24-pour-seduire-les-investisseurs-etrangers-et-concurrencer-les-bourses-asiatiques_6819063_3234.html",
+   "url_propre": "https://www.lemonde.fr/economie/article/2026/12/07/a-new-york-wall-street-va-fonctionner-23-heures-sur-24-pour-seduire-les-investisseurs-etrangers-et-concurrencer-les-bourses-asiatiques_6819063_3234.html",
+   "date_publication": "2026-12-07T04:30:21+00:00",
+   "vu_le": "2026-12-07T09:45:00.214809+00:00",
+   "resume": "Votre trafic a Ã©tÃ© identifiÃ© comme automatisÃ© (bot). Si vous Ãªtes partenaire autorisÃ©, abonnÃ© au Monde, ou si vous souhaitez obtenir une autorisation dâaccÃ¨s Ã ce contenu, merci de contacter : licensing[@]groupelemonde.fr en joignant une copie de cette page dâerreur, incluant votre adresse I"
+  },
+  {
+   "titre": "The landmark 35-hour working week deal that is a ‘beacon’ for German industry",
+   "source": "Financial Times",
+   "theme": "Finance / Economie (général)",
+   "couleur": "D9D9D9",
+   "url": "https://www.ft.com/content/a42fa967-73ae-47e3-bf9c-f6e9a8d30624?syn-25a6b1a6=1",
+   "url_propre": "https://www.ft.com/content/a42fa967-73ae-47e3-bf9c-f6e9a8d30624?syn-25a6b1a6=1",
+   "date_publication": "2026-12-07T04:00:02+00:00",
+   "vu_le": "2026-12-07T09:45:00.308636+00:00",
+   "resume": "Security verification Reviewing the security of your connection For help please visit help.ft.com. We apologise for any inconvenience. The following information can help our support team to resolve this issue. - Error code CG000 / 403 - Request ID a66298509c68b114"
+  },
   {
    "titre": "PetroChina Company Limited : Macquarie conserve son opinion négative - Zonebourse",
    "source": "ZoneBourse",
@@ -103,6 +653,17 @@
    "resume": "Security verification Reviewing the security of your connection For help please visit help.ft.com. We apologise for any inconvenience. The following information can help our support team to resolve this issue. - Error code CG000 / 403 - Request ID a65fa0b91b2e2491"
   },
   {
+   "titre": "Israel’s Eisenkot says he can form government",
+   "source": "Financial Times",
+   "theme": "Finance / Economie (général)",
+   "couleur": "D9D9D9",
+   "url": "https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6?syn-25a6b1a6=1",
+   "url_propre": "https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6?syn-25a6b1a6=1",
+   "date_publication": "2026-12-06T21:30:14+00:00",
+   "vu_le": "2026-12-07T09:45:00.174533+00:00",
+   "resume": "Security verification Reviewing the security of your connection For help please visit help.ft.com. We apologise for any inconvenience. The following information can help our support team to resolve this issue. - Error code CG000 / 403 - Request ID a662984fce7f07fb"
+  },
+  {
    "titre": "Crashed US F-16 was mistakenly shot down by American aircraft",
    "source": "Financial Times",
    "theme": "Finance / Economie (général)",
@@ -180,6 +741,17 @@
    "resume": ""
   },
   {
+   "titre": "Wall Street change d’horaires pour s’adapter aux marchés",
+   "source": "Le Figaro Economie",
+   "theme": "Bourse / Marchés",
+   "couleur": "FFD966",
+   "url": "https://www.lefigaro.fr/economie/wall-street-change-d-horaires-pour-s-adapter-aux-marches-20261206",
+   "url_propre": "https://www.lefigaro.fr/economie/wall-street-change-d-horaires-pour-s-adapter-aux-marches-20261206",
+   "date_publication": "2026-12-06T18:33:55+00:00",
+   "vu_le": "2026-12-07T09:44:59.738347+00:00",
+   "resume": "Le Nasdaq et le NYSE Arca ont étendu ce dimanche leurs horaires pour proposer la négociation presque sans interruption des actions américaines. Brendan McDermid / REUTERS L’achat d’actions américaines peut désormais s’effectuer presque sans interruption pendant la nuit. Après deux ans de préparation"
+  },
+  {
    "titre": "Action POWE VENT | Cours PVL Bourse Australian S.E. - Zonebourse Suisse",
    "source": "ZoneBourse",
    "theme": "Bourse / Marchés",
@@ -211,6 +783,17 @@
    "date_publication": "2026-12-06T18:15:18+00:00",
    "vu_le": "2026-12-06T18:59:45.688670+00:00",
    "resume": ""
+  },
+  {
+   "titre": "« Une pseudo-économie qui n’existe que dans les tableurs de l’administration » : la mobilisation contre un amendement sur le solaire prend de l’ampleur",
+   "source": "Le Figaro Economie",
+   "theme": "Entreprises",
+   "couleur": "9DC3E6",
+   "url": "https://www.lefigaro.fr/societes/une-pseudo-economie-qui-n-existe-que-dans-les-tableurs-de-l-administration-la-mobilisation-contre-un-amendement-sur-le-solaire-prend-de-l-ampleur-20261206",
+   "url_propre": "https://www.lefigaro.fr/societes/une-pseudo-economie-qui-n-existe-que-dans-les-tableurs-de-l-administration-la-mobilisation-contre-un-amendement-sur-le-solaire-prend-de-l-ampleur-20261206",
+   "date_publication": "2026-12-06T18:07:11+00:00",
+   "vu_le": "2026-12-07T09:44:59.857309+00:00",
+   "resume": "« Une pseudo-économie qui n’existe que dans les tableurs de l’administration » : la mobilisation contre un amendement sur le solaire prend de l’ampleur Installation de panneaux photovoltaïques sur le toit d’une maison. mmphoto / ADOBE STOCK DÉCRYPTAGE - Les conséquences de la décision du gouvernemen"
   },
   {
    "titre": "Man City leaders rebuked in full misconduct ruling",
@@ -598,6 +1181,17 @@
    "resume": ""
   },
   {
+   "titre": "«C’est cher et ça fait marchand de plastique» : à Paris, les marchés de Noël font-ils encore rêver ?",
+   "source": "Le Figaro Economie",
+   "theme": "Entreprises",
+   "couleur": "9DC3E6",
+   "url": "https://www.lefigaro.fr/conso/c-est-cher-et-ca-fait-marchand-de-plastique-a-paris-les-marches-de-noel-font-ils-encore-rever-20261205",
+   "url_propre": "https://www.lefigaro.fr/conso/c-est-cher-et-ca-fait-marchand-de-plastique-a-paris-les-marches-de-noel-font-ils-encore-rever-20261205",
+   "date_publication": "2026-12-06T08:45:38+00:00",
+   "vu_le": "2026-12-07T09:44:59.776060+00:00",
+   "resume": "Le marché de Noël des Champs-Élysées revendique une offre de produits à 85% originaires de France. Nadja Wohlleben / REUTERS REPORTAGE - Les marchés de Noël ont ouvert leurs portes depuis quelques semaines dans la capitale. Entre prix élevés et qualité inégale des produits, la magie de Noël laisse p"
+  },
+  {
    "titre": "SOITEC : VERY BIG NEWS / TSMC : \"Le plus important investissement industriel de.... - Boursorama",
    "source": "Boursorama",
    "theme": "Finance / Economie (général)",
@@ -840,17 +1434,6 @@
    "resume": ""
   },
   {
-   "titre": "René Proglio: Postes, Relations & Réseau - Zonebourse",
-   "source": "ZoneBourse",
-   "theme": "Bourse / Marchés",
-   "couleur": "FFD966",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtSXNTWXNVMFl6Y0t4RlRpS3d5YmVTZmVHV3FMaTVfMERJUURGVWx2OWtZRWY3dXBDS18ySmNfcE5CLWpfN29jaWl5Q0dEUHJzekdKRmFBWm56aGd6Q0VZYXBrM2s?oc=5&hl=fr&gl=FR&ceid=FR:fr",
-   "url_propre": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtSXNTWXNVMFl6Y0t4RlRpS3d5YmVTZmVHV3FMaTVfMERJUURGVWx2OWtZRWY3dXBDS18ySmNfcE5CLWpfN29jaWl5Q0dEUHJzekdKRmFBWm56aGd6Q0VZYXBrM2s?oc=5&hl=fr&gl=FR&ceid=FR%3Afr",
-   "date_publication": "2026-12-06T00:55:52+00:00",
-   "vu_le": "2026-12-06T02:40:05.463458+00:00",
-   "resume": ""
-  },
-  {
    "titre": "Nidal Hasan fusillé au Texas pour le meurtre de soldats américains - Boursorama",
    "source": "Boursorama",
    "theme": "Finance / Economie (général)",
@@ -859,50 +1442,6 @@
    "url_propre": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOUnI4SVBlYW40TXU4RGYxREpZY1BtNHFhUzg4QjBRX3UtanF6bU5sM0tNajJHbFhYS2ttTFVrTzVObjFkY0g3RFgzR0RsaFk3aGhZODI4UDd6S05zcTBrSER3Rm9KbXd6NEQ1aXVSZmk5ckVkVkdfTVBUa1FNb0ZsRXNQQUNWN2ZUdWl3a3FpQzRMci15dUF5aFVSY0llR1FicTNrS2w3UENIdGZIbk9sNk5VbmM1X1J2UnFhSnBaY2tJLXdBeEpZOEtEMlpOcXBrWUl3QW1wNmV1YVFTZ2swbW42VlVkZGVnSTVyaGhkMNIB9AFBVV95cUxPU3VEcTBpcWw3Q3h2U2s5TzJ1VTBKVG1XdlEzU0hrSm1zcHRfY08xbVdCbGtEdHlwVllZcWlYMnZxM21WYTdBSzY1aEE5REltTFMwQU9hcjllczdKdjdYTnYxQ0JBQmhVQUt0TU5FUUc5NnR3SDZqS19QWjU3VUFxbWNqb3lkUXcwZjVtbHljcGU1ZjBUSVUtNGdtbTRaVXg5dUFnX3dhR1BiQVJ0NlhsMWZhM2dPYl9JTFFpaURUQm0xWVExNE12VzdqWVdGVHRKeDI5V2xvamVvejFTU0xSYy1TbWxRMWp5aUlnenFYQ2doZ1FJ?oc=5&hl=fr&gl=FR&ceid=FR%3Afr",
    "date_publication": "2026-12-05T22:24:00+00:00",
    "vu_le": "2026-12-06T10:54:06.278828+00:00",
-   "resume": ""
-  },
-  {
-   "titre": "Apollo settles lawsuit over alleged sweetheart tax deal for founders",
-   "source": "Financial Times",
-   "theme": "Finance / Economie (général)",
-   "couleur": "D9D9D9",
-   "url": "https://www.ft.com/content/39e3b81f-9a41-4e77-b1cf-cc75ca863a0a?syn-25a6b1a6=1",
-   "url_propre": "https://www.ft.com/content/39e3b81f-9a41-4e77-b1cf-cc75ca863a0a?syn-25a6b1a6=1",
-   "date_publication": "2026-12-05T21:31:08+00:00",
-   "vu_le": "2026-12-06T02:40:04.406472+00:00",
-   "resume": "Security verification Reviewing the security of your connection For help please visit help.ft.com. We apologise for any inconvenience. The following information can help our support team to resolve this issue. - Error code CG000 / 403 - Request ID a657ec7b4972ae08"
-  },
-  {
-   "titre": "OpenAI et Anthropic redoublent d'efforts pour éviter une attaque des systèmes de chiffrement - Boursorama",
-   "source": "Boursorama",
-   "theme": "Finance / Economie (général)",
-   "couleur": "D9D9D9",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOU05oeE5CZ2JKaFRlSlA0aldzU0RDS2lVSDRZVFRvSzlVQmRFVFYtZTN6MnIyVG5sV3JzM0VabXNoU1ZXbW0tdWpMYm9ucUViNGFlYkhvUlZBUWxpZ1ZTTkRRX05kX3pHbUFZeV9MLXJURXowLXdEWW1DeVA5Y29KRi1GeGtuR2tIUHNZT1h1X0MyQ1Q5WDhkSV85S2xJRGpuckY3MTZDN0E2SDV0R2NyU0t6TUVDYUhHbzNza1ZUejB5QVAtUEg2V0tXWnllanZEdVhFaW9mNlZWZXQ2M0tZeGxiOVhyUTh3NFkyTUFoaS03WmVuUURQTTZIV1ZrcUHSAYQCQVVfeXFMTS1YXzFmd21HRF9NaGFJdzJFdzQ2YTNFMmt2clZMRWFlSUFRd1djaUw3UXFFMjMxYTQ2b3NoOWgxTmF3eVV6RFNfNmEtMGp6LVFBZ1lkdVJtUU1Xd0pxMTEwRjI3Vy1HZW5BQ0NEeXNHdkpUcFFReWVEQlpoYU9nbzkwd2hxS2dYNFdjcDFsaUsxRDE1Ujd2ZWxrQWR6MnBUeUROVktjX1RfTC1fSUNwZ3NoSXlUdTQ1cVNFQjZENVc5WDVqUjlZeUd1b0V5enhoamljQWR1eVdJLUFGVjItcHZqbTlmdlBRV2s0SVc5SFdyRFZtc09temxFemQ0WGk4eUIzbkQ?oc=5&hl=fr&gl=FR&ceid=FR:fr",
-   "url_propre": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOU05oeE5CZ2JKaFRlSlA0aldzU0RDS2lVSDRZVFRvSzlVQmRFVFYtZTN6MnIyVG5sV3JzM0VabXNoU1ZXbW0tdWpMYm9ucUViNGFlYkhvUlZBUWxpZ1ZTTkRRX05kX3pHbUFZeV9MLXJURXowLXdEWW1DeVA5Y29KRi1GeGtuR2tIUHNZT1h1X0MyQ1Q5WDhkSV85S2xJRGpuckY3MTZDN0E2SDV0R2NyU0t6TUVDYUhHbzNza1ZUejB5QVAtUEg2V0tXWnllanZEdVhFaW9mNlZWZXQ2M0tZeGxiOVhyUTh3NFkyTUFoaS03WmVuUURQTTZIV1ZrcUHSAYQCQVVfeXFMTS1YXzFmd21HRF9NaGFJdzJFdzQ2YTNFMmt2clZMRWFlSUFRd1djaUw3UXFFMjMxYTQ2b3NoOWgxTmF3eVV6RFNfNmEtMGp6LVFBZ1lkdVJtUU1Xd0pxMTEwRjI3Vy1HZW5BQ0NEeXNHdkpUcFFReWVEQlpoYU9nbzkwd2hxS2dYNFdjcDFsaUsxRDE1Ujd2ZWxrQWR6MnBUeUROVktjX1RfTC1fSUNwZ3NoSXlUdTQ1cVNFQjZENVc5WDVqUjlZeUd1b0V5enhoamljQWR1eVdJLUFGVjItcHZqbTlmdlBRV2s0SVc5SFdyRFZtc09temxFemQ0WGk4eUIzbkQ?oc=5&hl=fr&gl=FR&ceid=FR%3Afr",
-   "date_publication": "2026-12-05T19:04:32+00:00",
-   "vu_le": "2026-12-06T02:40:05.014779+00:00",
-   "resume": ""
-  },
-  {
-   "titre": "OpenAI et Anthropic accélèrent leurs efforts pour prévenir les attaques cryptographiques - Zonebourse Suisse",
-   "source": "ZoneBourse",
-   "theme": "Bourse / Marchés",
-   "couleur": "FFD966",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQnN3WUlyb1NuY2ZVRFBxVVUzdkNFc2FlSHVvY1VMOVFhb2QzRVZ3WWFKSFJzT0VXYURFQnR3aEFPWnVVYXVNeUpaS1VtR0lMeXhFZFNjcFRfdjdIb3pKTFpVLWtjbkJ4U3RhS3BSSTZtMlpDOV84QTJwUUl0Vk9yYjZMSUJZdjBpMkJjbTJ5TkNTQllPQllRc1VGYnVEVV9WRWR3YVNZelFNaWdZSFBWZzNkdVQwdlhpZlFMN2hQbHhKSk1qbFJkNW9VVUNLSWdOc3phZWU3UW9idEdseVdyYng5U2gyRFZWMFM0?oc=5&hl=fr&gl=FR&ceid=FR:fr",
-   "url_propre": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQnN3WUlyb1NuY2ZVRFBxVVUzdkNFc2FlSHVvY1VMOVFhb2QzRVZ3WWFKSFJzT0VXYURFQnR3aEFPWnVVYXVNeUpaS1VtR0lMeXhFZFNjcFRfdjdIb3pKTFpVLWtjbkJ4U3RhS3BSSTZtMlpDOV84QTJwUUl0Vk9yYjZMSUJZdjBpMkJjbTJ5TkNTQllPQllRc1VGYnVEVV9WRWR3YVNZelFNaWdZSFBWZzNkdVQwdlhpZlFMN2hQbHhKSk1qbFJkNW9VVUNLSWdOc3phZWU3UW9idEdseVdyYng5U2gyRFZWMFM0?oc=5&hl=fr&gl=FR&ceid=FR%3Afr",
-   "date_publication": "2026-12-05T18:28:16+00:00",
-   "vu_le": "2026-12-06T02:40:05.579183+00:00",
-   "resume": ""
-  },
-  {
-   "titre": "Forum Bourse GENFIT - 05/12/2026 19:01:53 - un short squeeze est certain - Boursorama",
-   "source": "Boursorama",
-   "theme": "Bourse / Marchés",
-   "couleur": "FFD966",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0bzVzal8talpQZWx2WlJnUGp6bEN4NzZzYXJfYkYySzZlaDV3TENVU0w2ZzhYLWlkYkhXN3ZmYlpicFo0cGZqWWc3NDBIVEtUWUQzcTR6czBuVGpieUx2aUFzS0Zld2RYNUROMTd5TE0yX2c?oc=5&hl=fr&gl=FR&ceid=FR:fr",
-   "url_propre": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0bzVzal8talpQZWx2WlJnUGp6bEN4NzZzYXJfYkYySzZlaDV3TENVU0w2ZzhYLWlkYkhXN3ZmYlpicFo0cGZqWWc3NDBIVEtUWUQzcTR6czBuVGpieUx2aUFzS0Zld2RYNUROMTd5TE0yX2c?oc=5&hl=fr&gl=FR&ceid=FR%3Afr",
-   "date_publication": "2026-12-05T18:01:53+00:00",
-   "vu_le": "2026-12-06T02:40:04.601991+00:00",
    "resume": ""
   },
   {
@@ -917,15 +1456,15 @@
    "resume": ""
   },
   {
-   "titre": "Agression au couteau à l'aéroport de Zurich: deux blessés - Zonebourse Suisse",
-   "source": "ZoneBourse",
-   "theme": "Bourse / Marchés",
-   "couleur": "FFD966",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPR1FyMmtjTkpWU0RrTkt3cklVcWRwS3ppLVczRE1uNkEtMmhDMk1LT2JYZDg0TVNyTHhaZFdLVlV3SFkyVGp1aF9ZdldXcjhCUmlRdk1wSnFEcks0UjFBbmdlSDdQeUQ3OFNuVjlBdUgxaWdpUWNQX1BXMHh5MWhtSkd6REJTaGtoSlNHY19xMnVvUTN6cGtoZ3JUdXFsVWEyV0l1YUVjeVFCNWhuaWx3X0czQTlBOUE?oc=5&hl=fr&gl=FR&ceid=FR:fr",
-   "url_propre": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPR1FyMmtjTkpWU0RrTkt3cklVcWRwS3ppLVczRE1uNkEtMmhDMk1LT2JYZDg0TVNyTHhaZFdLVlV3SFkyVGp1aF9ZdldXcjhCUmlRdk1wSnFEcks0UjFBbmdlSDdQeUQ3OFNuVjlBdUgxaWdpUWNQX1BXMHh5MWhtSkd6REJTaGtoSlNHY19xMnVvUTN6cGtoZ3JUdXFsVWEyV0l1YUVjeVFCNWhuaWx3X0czQTlBOUE?oc=5&hl=fr&gl=FR&ceid=FR%3Afr",
-   "date_publication": "2026-12-05T15:15:14+00:00",
-   "vu_le": "2026-12-06T02:40:05.635261+00:00",
-   "resume": ""
+   "titre": "Tourisme : Jean-Noël Barrot annonce baisser de moitié le nombre de visas touristiques octroyés aux Russes",
+   "source": "Le Figaro Economie",
+   "theme": "International",
+   "couleur": "F4B183",
+   "url": "https://www.lefigaro.fr/conjoncture/tourisme-jean-noel-barrot-annonce-baisser-de-moitie-le-nombre-de-visas-touristiques-octroyes-aux-russes-20261205",
+   "url_propre": "https://www.lefigaro.fr/conjoncture/tourisme-jean-noel-barrot-annonce-baisser-de-moitie-le-nombre-de-visas-touristiques-octroyes-aux-russes-20261205",
+   "date_publication": "2026-12-05T14:25:22+00:00",
+   "vu_le": "2026-12-07T09:44:59.845545+00:00",
+   "resume": "Tourisme : Jean-Noël Barrot annonce baisser de moitié le nombre de visas touristiques octroyés aux Russes Paris était critiqué par de nombreux pays européens pour continuer d’attirer les ressortissants de ce pays. Certains dénoncent des risques d’ingérence, de sabotage ou d’actes hybrides. Le contrô"
   },
   {
    "titre": "\"Une ligne rouge est en train d'être franchie\": le bras de fer entre Lula et Milei sur les accords commerciaux laisse planer le risque d'un éclatement du Mercosur - BFM",
@@ -1049,28 +1588,6 @@
    "resume": "La panique quantique fait plonger le cours du Bitcoin sous 51 000 dollars, un plus bas depuis deux ans Affolement général sur les cryptos suite à l’alerte du gouvernement américain sur la protection des chiffrements face à l’IA. Si la menace n’est pas immédiate, elle a réveillé les craintes d’un mar"
   },
   {
-   "titre": "Macompta.fr reprend ses services après une cyberattaque - Zonebourse",
-   "source": "ZoneBourse",
-   "theme": "Bourse / Marchés",
-   "couleur": "FFD966",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOUJDNU5pUjItLVk3YVJmdklzUnluU0w4WkUtV0Q2V3hYTEh2Sm8tX2hzcWQ4UHlYTUhHcGRnTkhRMEhkRlFqb0VYYm5oSkM4Ql9URDFIS09MbWJiZy1PVzAycTQzc0s5RlY0TUE2Z19zcTB4dmZWdmxwNU1lOHFlLXdubkVMc09hbzljaXNjWDFZSTd4R2dWQ2pwSVNHYkZmc2lPYjF0b2NhZHVNb1l0MWhNMkdHcjg?oc=5&hl=fr&gl=FR&ceid=FR:fr",
-   "url_propre": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOUJDNU5pUjItLVk3YVJmdklzUnluU0w4WkUtV0Q2V3hYTEh2Sm8tX2hzcWQ4UHlYTUhHcGRnTkhRMEhkRlFqb0VYYm5oSkM4Ql9URDFIS09MbWJiZy1PVzAycTQzc0s5RlY0TUE2Z19zcTB4dmZWdmxwNU1lOHFlLXdubkVMc09hbzljaXNjWDFZSTd4R2dWQ2pwSVNHYkZmc2lPYjF0b2NhZHVNb1l0MWhNMkdHcjg?oc=5&hl=fr&gl=FR&ceid=FR%3Afr",
-   "date_publication": "2026-12-04T15:30:00+00:00",
-   "vu_le": "2026-12-06T02:40:05.779599+00:00",
-   "resume": ""
-  },
-  {
-   "titre": "Bourse : parmi 238 ETF éligibles au PEA, celui misant sur l’Inde a gagné plus de 18 % en novembre 2026",
-   "source": "Le Figaro Bourse",
-   "theme": "Bourse / Marchés",
-   "couleur": "FFD966",
-   "url": "https://bourse.lefigaro.fr/actu-conseils/bourse-parmi-238-etf-eligibles-au-pea-celui-misant-sur-l-inde-a-gagne-plus-de-18-en-novembre-2026-20261204",
-   "url_propre": "https://bourse.lefigaro.fr/actu-conseils/bourse-parmi-238-etf-eligibles-au-pea-celui-misant-sur-l-inde-a-gagne-plus-de-18-en-novembre-2026-20261204",
-   "date_publication": "2026-12-04T14:27:45+00:00",
-   "vu_le": "2026-12-06T02:40:04.865065+00:00",
-   "resume": "Les données des 238 ETF éligibles au PEA étudiés ont été fournies par Trackinsight. Suphachai - stock.adobe.com S’il existe 238 fonds indiciels cotés éligibles au plan d’épargne en actions (PEA), normalement réservé aux actions des entreprises européennes, certains permettent de s’exposer à des marc"
-  },
-  {
    "titre": "\"On parle tout simplement de la mort du Bitcoin\": pourquoi l’IA pourrait faire vaciller les cryptomonnaies (et toute la sécurité numérique avec) - BFM",
    "source": "BFM Business",
    "theme": "Finance / Economie (général)",
@@ -1126,15 +1643,15 @@
    "resume": ""
   },
   {
-   "titre": "ITC serait en négociations avancées pour acquérir Vahdam India - Zonebourse",
-   "source": "ZoneBourse",
+   "titre": "« La France devient la nouvelle Silicon Valley » : ce scénario un peu fou de Saxo Banque pour 2027",
+   "source": "Le Figaro Bourse",
    "theme": "Bourse / Marchés",
    "couleur": "FFD966",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU2xTNHJyNlFwNzJTbUNPbFVqQmxrbURwQ1kyUGN2TlNyOFoteGttQlg1aFBSV1Q2Zzd6RktLWEJuUUl5aVY1WlhJVmN2cUM0RTBFUVF6eTlrcTdkLWl5aGVFRk1OaFZJN3Zzc05UUGg0MU9ZalR1ZGxMSkRNUzZ1SlpGemItWGZCTGQ5U0htVUlDVGEtTmY5dlNrdWpMeDhzcEdocjItSmRacllBNHZ3NV80QWVxQmhEcmtCZXh2ZXY?oc=5&hl=fr&gl=FR&ceid=FR:fr",
-   "url_propre": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU2xTNHJyNlFwNzJTbUNPbFVqQmxrbURwQ1kyUGN2TlNyOFoteGttQlg1aFBSV1Q2Zzd6RktLWEJuUUl5aVY1WlhJVmN2cUM0RTBFUVF6eTlrcTdkLWl5aGVFRk1OaFZJN3Zzc05UUGg0MU9ZalR1ZGxMSkRNUzZ1SlpGemItWGZCTGQ5U0htVUlDVGEtTmY5dlNrdWpMeDhzcEdocjItSmRacllBNHZ3NV80QWVxQmhEcmtCZXh2ZXY?oc=5&hl=fr&gl=FR&ceid=FR%3Afr",
-   "date_publication": "2026-12-04T06:00:00+00:00",
-   "vu_le": "2026-12-06T02:40:05.657867+00:00",
-   "resume": ""
+   "url": "https://bourse.lefigaro.fr/actu-conseils/la-france-devient-la-nouvelle-silicon-valley-ce-scenario-un-peu-fou-de-saxo-banque-pour-2027-20261204",
+   "url_propre": "https://bourse.lefigaro.fr/actu-conseils/la-france-devient-la-nouvelle-silicon-valley-ce-scenario-un-peu-fou-de-saxo-banque-pour-2027-20261204",
+   "date_publication": "2026-12-04T06:02:00+00:00",
+   "vu_le": "2026-12-07T09:44:59.928690+00:00",
+   "resume": "Saxo Banque imagine la France en fer de lance de l’IA grâce à l’introduction en Bourse de Mistral AI en 2027. Un scénario improbable, la licorne française n’envisageant pas, jusqu’à présent, d’IPO avant plusieurs années. Adobe/Le Figaro Bourse Macroéconomie, politique monétaire, phénomènes de marché"
   },
   {
    "titre": "ITC serait en négociations avancées pour acquérir Vahdam India - Zonebourse Suisse",
@@ -1146,6 +1663,17 @@
    "date_publication": "2026-12-04T06:00:00+00:00",
    "vu_le": "2026-12-06T10:54:06.986607+00:00",
    "resume": ""
+  },
+  {
+   "titre": "La Lettre des placements, l’hebdomadaire boursier du Figaro, fait sa révolution numérique",
+   "source": "Le Figaro Bourse",
+   "theme": "Bourse / Marchés",
+   "couleur": "FFD966",
+   "url": "https://bourse.lefigaro.fr/actu-conseils/la-lettre-des-placements-l-hebdomadaire-boursier-du-figaro-fait-sa-revolution-numerique-20261203",
+   "url_propre": "https://bourse.lefigaro.fr/actu-conseils/la-lettre-des-placements-l-hebdomadaire-boursier-du-figaro-fait-sa-revolution-numerique-20261203",
+   "date_publication": "2026-12-03T15:54:50+00:00",
+   "vu_le": "2026-12-07T09:45:00.137520+00:00",
+   "resume": "La Lettre des placements se tourne résolument vers le numérique et adopte une nouvelle formule plus réactive pour couvrir l’actualité boursière. Le Figaro Dès le mercredi 9 décembre, La Lettre des placements fera peau neuve : elle prendra la forme d’une newsletter numérique pensée pour tous les écra"
   },
   {
    "titre": "Rebond confirmé du CAC 40 mais un peu trop rapide: les seuils techniques à surveiller pour se placer",
